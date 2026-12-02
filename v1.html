@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Al Aliaa Polyclinic · مجمع علياء الطبي — Website Concept</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2212%22 fill=%22%231F4D44%22/%3E%3Cpath d=%22M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z%22 fill=%22white%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF6EE; --cream-2:#F2EADC; --paper:#FFFDF8;
+  --green:#1F4D44; --green-2:#2D6B5E; --green-l:#E3EDE8;
+  --terra:#B4643C; --gold:#C9A66B;
+  --ink:#22302C; --ink-2:#5B6763; --line:#E2D8C6;
+  --serif:"Lora",Georgia,serif; --sans:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  --ar:"Noto Naskh Arabic","Amiri",serif;
+  --pad:clamp(18px,4.5vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--cream);color:var(--ink);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--green)}
+h2{font-size:clamp(34px,4vw,52px)}
+.kicker{font:600 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.lead{font-size:clamp(17px,1.3vw,20px);color:var(--ink-2);max-width:56ch}
+section{padding:clamp(80px,9vw,120px) 0}
+.ar-t{font-family:var(--ar)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:6px;font:600 16px/1 var(--sans);border:2px solid var(--green);color:var(--green);background:none;cursor:pointer;transition:all .25s}
+.btn:hover{background:var(--green);color:#fff}
+.btn.solid{background:var(--green);color:#fff}
+.btn.solid:hover{background:var(--green-2);border-color:var(--green-2)}
+.btn.terra{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.terra:hover{background:#9C5431;border-color:#9C5431}
+.btn.white{border-color:#fff;color:#fff}.btn.white:hover{background:#fff;color:var(--green)}
+.btn svg{width:19px;height:19px}
+
+/* pattern */
+.pattern{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C9A66B' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M40 4 L49 31 L76 40 L49 49 L40 76 L31 49 L4 40 L31 31 Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0 L12 12 M80 0 L68 12 M0 80 L12 68 M80 80 L68 68'/%3E%3C/g%3E%3C/svg%3E")}
+
+.ribbon{background:#13332D;color:#CFE0D9;text-align:center;font:500 12px/1.4 var(--sans);letter-spacing:.06em;padding:8px 14px}
+.topbar{background:var(--green);color:#E4EEE9;font-size:15px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:44px;gap:16px}
+.topbar .g{display:flex;gap:26px;align-items:center}
+.topbar svg{width:15px;height:15px;vertical-align:-2px;margin-right:6px;opacity:.8}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(31,77,68,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:90px;gap:24px}
+.logo{display:flex;align-items:center;gap:14px}
+.mark{width:54px;height:54px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;flex:none;box-shadow:inset 0 0 0 3px var(--paper),0 0 0 2px var(--gold)}
+.mark svg{width:28px;height:28px}
+.logo .t{display:flex;flex-direction:column;line-height:1.1}
+.logo .en{font:600 22px/1.1 var(--serif);color:var(--green)}
+.logo .arn{font:600 19px/1.3 var(--ar);color:var(--terra)}
+.links{display:flex;gap:34px;font-weight:500;font-size:16px}
+.links a{padding:6px 0;border-bottom:2px solid transparent;transition:.25s}
+.links a:hover{border-color:var(--terra);color:var(--green)}
+.navr{display:flex;align-items:center;gap:14px}
+.lang{border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex}
+.lang button{background:none;border:0;padding:10px 14px;cursor:pointer;font:600 14px/1 var(--sans);color:var(--ink-2)}
+.lang button[data-l=ar]{font-family:var(--ar);font-size:16px}
+.lang button.on{background:var(--green);color:#fff}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:var(--green);margin:6px auto;border-radius:2px}
+.mnav{position:fixed;inset:0;background:var(--paper);z-index:80;padding:24px var(--pad);display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .3s}
+.mnav.open{opacity:1;pointer-events:auto}
+.mnav .x{align-self:flex-end;background:none;border:0;font:300 42px/1 var(--sans);cursor:pointer;color:var(--green)}
+.mnav a.l{font:500 32px/1.5 var(--serif);color:var(--green);border-bottom:1px solid var(--line);padding:10px 0}
+
+/* hero */
+.hero{padding:clamp(56px,7vw,96px) 0 clamp(70px,8vw,110px);position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(36px,5vw,80px);align-items:center}
+.hero .arb{font:700 clamp(30px,3.2vw,44px)/1.4 var(--ar);color:var(--terra);margin:18px 0 6px}
+.hero h1{font-size:clamp(42px,5vw,68px);margin-bottom:22px}
+.hero h1 em{color:var(--terra);font-style:italic}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{background:var(--green-l);color:var(--green);padding:8px 14px;border-radius:30px;font-size:15px;font-weight:500}
+.panel{border-radius:14px;color:#fff;padding:clamp(30px,4vw,48px);position:relative;overflow:hidden;box-shadow:0 30px 60px -20px rgba(31,77,68,.45)}
+.panel .arch{position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(201,166,107,.35)}
+.panel h3{color:#fff;font-size:30px;margin-bottom:6px}
+.panel .sub{color:#CFE0D9;font-size:16px;margin-bottom:26px}
+.prow{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(255,255,255,.15)}
+.prow .ic{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;flex:none}
+.prow .ic svg{width:21px;height:21px}
+.prow b{display:block;font-weight:600;font-size:17px}
+.prow span{color:#CFE0D9;font-size:15px}
+.panel .btn{margin-top:22px;width:100%}
+.open-now{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:30px;font-size:13px;font-weight:600;letter-spacing:.04em;margin-bottom:18px}
+.open-now i{width:8px;height:8px;border-radius:50%;background:#7DDBA3;box-shadow:0 0 0 4px rgba(125,219,163,.25)}
+
+/* strip */
+.strip{background:var(--paper);border-block:1px solid var(--line);padding:0}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip .s{padding:30px 24px;display:flex;gap:16px;align-items:center;border-left:1px solid var(--line)}
+.strip .s:first-child{border-left:0;padding-left:0}
+.strip svg{width:34px;height:34px;flex:none;color:var(--terra)}
+.strip b{display:block;font:600 19px/1.2 var(--serif);color:var(--green)}
+.strip span{font-size:15px;color:var(--ink-2)}
+
+/* departments */
+.head{text-align:center;max-width:760px;margin:0 auto 56px}
+.head h2{margin:16px 0 16px}
+.head .lead{margin:0 auto}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dep{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:34px 30px;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.dep:hover{transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(31,77,68,.35);border-color:var(--gold)}
+.dep .ic{width:64px;height:64px;border-radius:50%;background:var(--green-l);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.dep .ic svg{width:32px;height:32px;color:var(--green)}
+.dep h3{font-size:25px;margin-bottom:2px}
+.dep .arn{font:600 18px/1.6 var(--ar);color:var(--terra);margin-bottom:10px}
+.dep p{font-size:16px;color:var(--ink-2)}
+.dep a{display:inline-block;margin-top:18px;font-weight:600;color:var(--green);border-bottom:2px solid var(--gold)}
+.dep.cta{background:var(--terra);border-color:var(--terra);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.dep.cta h3{color:#fff;font-size:28px}
+.dep.cta p{color:#F6E3D6;margin-top:10px}
+
+/* about */
+.about{background:var(--cream-2)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.about h2{margin:16px 0 22px}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.values div{background:var(--paper);border-radius:10px;padding:22px;border:1px solid var(--line)}
+.values b{display:block;font:600 19px/1.3 var(--serif);color:var(--green);margin-bottom:4px}
+.values span{font-size:15px;color:var(--ink-2)}
+.quote{border-radius:14px;padding:clamp(34px,4vw,54px);color:#fff;position:relative}
+.quote .qm{font:400 120px/0.6 var(--serif);color:var(--gold);display:block;height:50px}
+.quote p{font:400 italic clamp(24px,2.4vw,32px)/1.4 var(--serif);margin:10px 0 24px}
+.quote .who{display:flex;align-items:center;gap:14px;font-size:15px;color:#CFE0D9}
+.quote .who b{color:#fff;display:block;font-size:16px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:18px}
+.quote2{margin-top:20px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px 30px}
+.quote2 p{font:italic 400 21px/1.5 var(--serif);color:var(--ink)}
+.quote2 small{display:block;margin-top:12px;color:var(--ink-2);font-size:14px}
+
+/* doctors */
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:36px 30px;text-align:center}
+.mono{width:112px;height:112px;border-radius:50%;margin:0 auto 22px;display:flex;align-items:center;justify-content:center;font:500 38px/1 var(--serif);color:#fff;box-shadow:inset 0 0 0 4px var(--paper),0 0 0 2px var(--gold)}
+.doc h3{font-size:24px}
+.doc p{color:var(--ink-2);font-size:15px;margin-top:6px}
+.doc .tag{display:inline-block;margin-top:14px;background:var(--green-l);color:var(--green);font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px}
+.note{text-align:center;margin-top:28px;font-size:14px;color:var(--ink-2)}
+
+/* visit */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--cream)}
+.visit .info{padding:clamp(32px,4vw,56px)}
+.visit h2{margin:14px 0 30px}
+.rowi{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.rowi svg{width:24px;height:24px;color:var(--terra);flex:none;margin-top:3px}
+.rowi b{display:block;color:var(--green);font-weight:600}
+.rowi span,.rowi a{color:var(--ink-2);font-size:17px}
+.hours{width:100%;font-size:16px;border-collapse:collapse;margin-top:4px}
+.hours td{padding:3px 0;color:var(--ink-2)}
+.hours td:last-child{text-align:right;color:var(--ink)}
+.map{position:relative;min-height:520px;background:var(--green-l)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* booking */
+.book{color:#fff}
+.book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,80px);align-items:center}
+.book h2{color:#fff;margin:16px 0 18px}
+.book .kicker{color:var(--gold)}
+.book .lead{color:#D6E5DF}
+.book .arb{font:700 30px/1.5 var(--ar);color:var(--gold);margin-top:6px}
+form{background:var(--paper);color:var(--ink);border-radius:14px;padding:clamp(28px,3.5vw,44px);display:grid;gap:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
+form h3{font-size:28px}
+form label{font-weight:600;font-size:14px;color:var(--green);display:grid;gap:8px}
+form input,form select{font:400 17px/1.2 var(--sans);padding:14px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);outline:none;width:100%;-webkit-appearance:none;appearance:none}
+form input:focus,form select:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form small{color:var(--ink-2);font-size:13px;text-align:center}
+.done{display:none;text-align:center;padding:30px 0}
+.done .ok{width:70px;height:70px;border-radius:50%;background:var(--green-l);color:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:34px}
+
+/* footer */
+footer{background:#13332D;color:#B8CCC4;font-size:16px}
+.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:44px;padding:80px 0 56px}
+footer .logo .en{color:#fff}
+footer .logo .arn{color:var(--gold)}
+footer h4{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+footer a{display:block;padding:4px 0}
+footer a:hover{color:#fff}
+.soc{display:flex;gap:10px;margin-top:24px}
+.soc a{width:42px;height:42px;border-radius:50%;border:1px solid #2F5249;display:flex;align-items:center;justify-content:center;padding:0;font-size:13px;font-weight:600}
+.soc a:hover{background:var(--gold);border-color:var(--gold);color:#13332D}
+.f-bot{border-top:1px solid #244740;padding:24px 0 30px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+
+.call{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--terra);color:#fff;padding:15px 22px 15px 16px;border-radius:50px;box-shadow:0 12px 28px rgba(0,0,0,.22);font-weight:600;font-size:15px;transition:transform .25s}
+.call:hover{transform:translateY(-3px)}
+.call svg{width:22px;height:22px}
+
+
+/* --- v1.5 additions --- */
+.mc{padding:0;background:var(--paper)}
+.mc .g{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.mc .art{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:50px}
+.mc .art .rings{position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid rgba(201,166,107,.35);box-shadow:0 0 0 60px rgba(255,255,255,.03),0 0 0 120px rgba(255,255,255,.025)}
+.mc .art .big{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:380px;width:100%}
+.mc .art .big div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px 18px;color:#fff;backdrop-filter:blur(2px)}
+.mc .art .big svg{width:30px;height:30px;color:var(--gold);margin-bottom:10px}
+.mc .art .big b{display:block;font:500 19px/1.25 var(--serif)}
+.mc .art .big span{font-size:14px;color:#CFE0D9}
+.mc .txt{padding:clamp(44px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
+.mc h2{margin:14px 0 18px}
+.ticks{list-style:none;display:grid;gap:12px;margin:26px 0 32px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:17px}
+.ticks li::before{content:"";flex:none;margin-top:7px;width:18px;height:18px;border-radius:50%;background:var(--green-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F4D44' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat}
+.dep ul{list-style:none;margin-top:12px;display:grid;gap:6px}
+.dep ul li{font-size:15px;color:var(--ink-2);padding-left:16px;position:relative}
+.dep ul li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.journey .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.journey .steps::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.st{text-align:center;position:relative}
+.st .n{width:76px;height:76px;border-radius:50%;margin:0 auto 20px;background:var(--paper);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font:600 28px/1 var(--serif);color:var(--green);position:relative;z-index:1}
+.st h3{font-size:23px;margin-bottom:8px}
+.st p{font-size:16px;color:var(--ink-2);max-width:24ch;margin:0 auto}
+.reviews{background:var(--cream-2)}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.rc p{font:italic 400 20px/1.5 var(--serif);color:var(--ink)}
+.rc .who{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink-2)}
+.rc .av{width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--serif)}
+.rc .who b{display:block;color:var(--ink);font-size:15px}
+.rc.feat{background:var(--green);border-color:var(--green)}
+.rc.feat p{color:#fff;font-size:24px}
+.rc.feat .who{color:#CFE0D9}.rc.feat .who b{color:#fff}.rc.feat .av{background:var(--gold);color:#13332D}
+.rnote{text-align:center;margin-top:30px}
+.rnote a{font-weight:600;color:var(--green);border-bottom:2px solid var(--gold)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px);align-items:start}
+.faq h2{margin:14px 0 18px}
+details.q{border-bottom:1px solid var(--line);padding:4px 0}
+details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:500 21px/1.35 var(--serif);color:var(--green)}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font:300 22px/1 var(--sans);transition:transform .25s,background .25s}
+details.q[open] summary::after{transform:rotate(45deg);background:var(--green-l)}
+details.q p{padding:0 0 22px;color:var(--ink-2);font-size:17px;max-width:60ch}
+.band2{padding:0}
+.band2 .in{border-radius:18px;padding:clamp(40px,5vw,70px);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin:0 auto}
+.band2 h2{color:#fff;font-size:clamp(30px,3.4vw,44px);max-width:20ch}
+.band2 .arb{font:700 24px/1.5 var(--ar);color:var(--gold);margin-top:6px}
+.band2 .b{display:flex;gap:12px;flex-wrap:wrap}
+@media (max-width:1040px){.mc .g,.faq .wrap{grid-template-columns:1fr}.mc .art{min-height:420px}.rgrid{grid-template-columns:1fr 1fr}.rc.feat{grid-column:span 2}.journey .steps{grid-template-columns:1fr 1fr;row-gap:40px}.journey .steps::before{display:none}}
+@media (max-width:620px){.rgrid{grid-template-columns:1fr}.rc.feat{grid-column:auto}.journey .steps{grid-template-columns:1fr}.band2 .b .btn{width:100%}.mc .art{padding:40px 20px}}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* Arabic mode */
+body.ar{direction:rtl}
+body.ar,body.ar h1,body.ar h2,body.ar h3,body.ar .btn,body.ar .kicker,body.ar .lead,body.ar p,body.ar b,body.ar span,body.ar a,body.ar label,body.ar td{font-family:var(--ar)}
+body.ar .kicker{letter-spacing:0}
+body.ar .strip .s:first-child{padding-left:24px;padding-right:0;border-left:1px solid var(--line)}
+body.ar .strip .s:last-child{border-left:0}
+body.ar .hours td:last-child{text-align:left}
+body.ar .call{right:auto;left:22px}
+
+@media (max-width:1040px){
+  .links,.navr .btn,.topbar .hide{display:none}
+  .burger{display:block}
+  .hero .wrap,.about .wrap,.visit .g,.book .wrap{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .strip .s{padding:24px 16px}
+  .strip .s:nth-child(3){border-left:0;padding-left:0}
+  .strip .s:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .deps{grid-template-columns:1fr 1fr}
+  .docs{grid-template-columns:1fr 1fr}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  body{font-size:17px}
+  .topbar{font-size:14px}
+  .nav{height:78px}
+  .mark{width:46px;height:46px}.mark svg{width:24px;height:24px}
+  .logo .en{font-size:18px}.logo .arn{font-size:16px}
+  .lang{display:none}
+  .hero h1{font-size:40px}
+  .hero .ctas .btn{width:100%}
+  .strip .wrap{grid-template-columns:1fr}
+  .strip .s{border-left:0!important;padding:20px 0!important;border-bottom:1px solid var(--line)}
+  .strip .s:last-child{border-bottom:0}
+  .deps,.docs,.values{grid-template-columns:1fr}
+  .map{min-height:340px}
+  form .row{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr;gap:36px;padding:60px 0 40px}
+  .call span{display:none}.call{padding:16px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-cross" viewBox="0 0 24 24" fill="currentColor"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></symbol>
+  <symbol id="i-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M3 20v-4a4 4 0 0 1 8 0M13 16a4 4 0 0 1 8 0v4M9.5 20v-2a2.5 2.5 0 0 1 5 0v2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-baby" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="11" r="7"/><circle cx="9.5" cy="10" r=".6" fill="currentColor"/><circle cx="14.5" cy="10" r=".6" fill="currentColor"/><path d="M9.5 14a3.5 3.5 0 0 0 5 0M12 4c1 0 1.5-1 1-2"/></symbol>
+  <symbol id="i-woman" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M12 13v9M8.5 18.5h7"/></symbol>
+  <symbol id="i-skin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 3c2 0 3 1 5 1s3-1 5-1c3 0 4.5 2.5 4 6-.4 2.6-1.5 4-2 7-.4 2.5-1 5-2.5 5S14.6 18 12 18s-2 3-3.5 3S6.4 18.5 6 16c-.5-3-1.6-4.4-2-7-.5-3.5 1-6 3-6z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+</svg>
+
+<div class="ribbon">Website concept prepared for Al Aliaa Polyclinic · Preview only — not live</div>
+<div class="topbar">
+  <div class="wrap">
+    <div class="g"><a href="tel:+97143493600"><svg><use href="#i-phone"/></svg>04 349 3600</a><span class="hide"><svg><use href="#i-pin"/></svg>Villa 327, Jumeirah Beach Road, Jumeira 2</span></div>
+    <div class="g"><span><svg><use href="#i-clock"/></svg>Open today until 9 PM</span></div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5z"/></svg></span>
+      <span class="t"><span class="en">Al Aliaa Polyclinic</span><span class="arn">مجمع علياء الطبي</span></span>
+    </a>
+    <nav class="links">
+      <a href="#departments" data-t="n1">Departments</a>
+      <a href="#about" data-t="n2">About</a>
+      <a href="#doctors" data-t="n3">Doctors</a>
+      <a href="#visit" data-t="n4">Contact</a>
+    </nav>
+    <div class="navr">
+      <div class="lang"><button class="on" data-l="en">EN</button><button data-l="ar">عربي</button></div>
+      <a href="#book" class="btn solid" data-t="bk">Book Appointment</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <button class="x" id="close" aria-label="Close">×</button>
+  <a class="l" href="#departments">Departments</a>
+  <a class="l" href="#about">About</a>
+  <a class="l" href="#doctors">Doctors</a>
+  <a class="l" href="#visit">Contact</a>
+  <div class="lang" style="display:flex;width:max-content;margin:28px 0 18px"><button class="on" data-l="en">English</button><button data-l="ar">العربية</button></div>
+  <a class="btn solid" href="#book">Book Appointment</a>
+  <a class="btn" style="margin-top:10px" href="tel:+97143493600">Call 04 349 3600</a>
+</div>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker rv" data-t="hk">Family clinic · Jumeirah Beach Road</div>
+      <div class="arb rv d1">مجمع علياء الطبي</div>
+      <h1 class="rv d1" data-t="h1">Caring for your family, <em>like our own.</em></h1>
+      <p class="lead rv d2" data-t="hp">Women's health, children's care, skin, aesthetics and dentistry — under one roof, with doctors who know you by name.</p>
+      <div class="ctas rv d3">
+        <a href="#book" class="btn solid" data-t="hb1"><svg><use href="#i-cal"/></svg>Book an Appointment</a>
+        <a href="tel:+97143493600" class="btn"><svg><use href="#i-phone"/></svg>04 349 3600</a>
+      </div>
+      <div class="chips rv d3"><span data-t="c1">Gynaecology</span><span data-t="c2">Paediatrics</span><span data-t="c3">Dermatology</span><span data-t="c4">Aesthetics</span><span data-t="c5">Dental</span></div>
+    </div>
+    <div class="panel pattern rv d2">
+      <span class="arch"></span>
+      <div class="open-now"><i></i><span data-t="on">OPEN TODAY · UNTIL 9 PM</span></div>
+      <h3 data-t="vh">Visit us today</h3>
+      <div class="sub" data-t="vs">Book online or call ahead</div>
+      <div class="prow"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Villa 327, Jumeirah Beach Road</b><span>Jumeira 2, Dubai</span></div></div>
+      <div class="prow"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><b data-t="hr">Open 9 AM – 9 PM</b><span data-t="hr2">Morning, afternoon &amp; evening clinics</span></div></div>
+      <div class="prow"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><b>04 349 3600</b><span data-t="ph">Call or book online in 1 minute</span></div></div>
+      <a class="btn terra" href="#book" data-t="pb">Book Your Visit</a>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap">
+    <div class="s rv"><svg><use href="#i-family"/></svg><div><b data-t="s1">Whole-family care</b><span data-t="s1b">Mothers, children &amp; adults</span></div></div>
+    <div class="s rv d1"><svg><use href="#i-woman"/></svg><div><b data-t="s2">Women doctors</b><span data-t="s2b">Comfortable, private care</span></div></div>
+    <div class="s rv d2"><svg><use href="#i-shield"/></svg><div><b data-t="s3">Clean &amp; hygienic</b><span data-t="s3b">Praised by our patients</span></div></div>
+    <div class="s rv d3"><svg><use href="#i-heart"/></svg><div><b data-t="s4">Personal attention</b><span data-t="s4b">Doctors who take time</span></div></div>
+  </div>
+</section>
+
+<section id="departments">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker rv" data-t="dk">Our departments</div>
+      <h2 class="rv d1" data-t="dh">Everything your family needs, in one place.</h2>
+      <p class="lead rv d2" data-t="dp">No running between clinics. From pregnancy check-ups to your child's first ear piercing to a brighter smile — we're here.</p>
+    </div>
+    <div class="deps">
+      <div class="dep rv"><div class="ic"><svg><use href="#i-woman"/></svg></div><h3>Gynaecology &amp; Obstetrics</h3><div class="arn">أمراض النساء والتوليد</div><p>Care for women at every stage, in a private, comfortable setting.</p><ul><li>Gynaecology check-ups</li><li>Pregnancy care &amp; follow-up</li><li>Women's wellness</li></ul><a href="#book" data-dep="Gynaecology">Book →</a></div>
+      <div class="dep rv d1"><div class="ic"><svg><use href="#i-baby"/></svg></div><h3>Paediatrics</h3><div class="arn">طب الأطفال</div><p>Gentle, patient care for babies and children.</p><ul><li>Check-ups &amp; growth</li><li>Vaccinations</li><li>Everyday illness · ear piercing</li></ul><a href="#book" data-dep="Paediatrics">Book →</a></div>
+      <div class="dep rv d2"><div class="ic"><svg><use href="#i-skin"/></svg></div><h3>Dermatology</h3><div class="arn">الأمراض الجلدية</div><p>Skin, hair and nail care for the whole family.</p><ul><li>Skin conditions</li><li>Hair &amp; scalp concerns</li><li>Children's skin</li></ul><a href="#book" data-dep="Dermatology">Book →</a></div>
+      <div class="dep rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3>Aesthetics</h3><div class="arn">التجميل</div><p>Natural-looking results, planned with your doctor.</p><ul><li>Consultation first</li><li>Skin rejuvenation</li><li>Tailored treatment plans</li></ul><a href="#book" data-dep="Aesthetics">Book →</a></div>
+      <div class="dep rv d1"><div class="ic"><svg><use href="#i-tooth"/></svg></div><h3>Dental</h3><div class="arn">طب الأسنان</div><p>Healthy smiles for adults and children.</p><ul><li>Check-ups &amp; cleaning</li><li>Children's dentistry</li><li>Everyday dental care</li></ul><a href="#book" data-dep="Dental">Book →</a></div>
+      <div class="dep cta rv d2"><div><h3>Not sure which doctor you need?</h3><p>Call us and our team will guide you to the right specialist.</p></div><a href="tel:+97143493600" class="btn white" style="margin-top:24px;border-bottom:2px solid #fff">Call 04 349 3600</a></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="mc">
+  <div class="g">
+    <div class="art pattern">
+      <span class="rings"></span>
+      <div class="big rv">
+        <div><svg><use href="#i-woman"/></svg><b>Pregnancy</b><span>Care &amp; follow-up</span></div>
+        <div><svg><use href="#i-baby"/></svg><b>Newborns</b><span>Check-ups</span></div>
+        <div><svg><use href="#i-shield"/></svg><b>Vaccines</b><span>For little ones</span></div>
+        <div><svg><use href="#i-heart"/></svg><b>Mums</b><span>Women's wellness</span></div>
+      </div>
+    </div>
+    <div class="txt">
+      <div class="kicker rv">Mothers &amp; children</div>
+      <h2 class="rv d1">From pregnancy to the playground.</h2>
+      <p class="lead rv d2">Gynaecology and paediatrics under one roof means mum and child can be seen in the same visit, by doctors who already know the family.</p>
+      <ul class="ticks rv d2">
+        <li>Women's health and pregnancy follow-up</li>
+        <li>Children's check-ups and vaccinations</li>
+        <li>Gentle ear piercing for little ones</li>
+        <li>One clinic, one file, one family</li>
+      </ul>
+      <div class="rv d3" style="display:flex;gap:12px;flex-wrap:wrap"><a href="#book" class="btn solid" data-dep="Gynaecology">Book for mum</a><a href="#book" class="btn" data-dep="Paediatrics">Book for child</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="kicker rv" data-t="ak">About Al Aliaa</div>
+      <h2 class="rv d1" data-t="ah">A neighbourhood clinic families trust.</h2>
+      <p class="lead rv d2" data-t="ap">For years, families in Jumeirah have come to Al Aliaa for honest advice and kind, careful treatment. We're a family clinic — personal, unhurried and always welcoming.</p>
+      <div class="values">
+        <div class="rv"><b>Kind doctors</b><span>Time to listen, explain and reassure.</span></div>
+        <div class="rv d1"><b>Spotless clinic</b><span>Hygiene our patients notice.</span></div>
+        <div class="rv d2"><b>Friendly team</b><span>Greeted warmly from the door.</span></div>
+        <div class="rv d3"><b>Close to home</b><span>On Jumeirah Beach Road.</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="quote pattern rv d1">
+        <div class="kicker" style="color:var(--gold)">At a glance</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px">
+          <div><div style="font:500 52px/1 var(--serif)">5</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Departments under one roof</div></div>
+          <div><div style="font:500 52px/1 var(--serif)">12h</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Open 9 AM – 9 PM</div></div>
+          <div><div style="font:500 30px/1.2 var(--serif)">Mum &amp; child</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Gynaecology + paediatrics</div></div>
+          <div><div style="font:500 30px/1.2 var(--serif)">Jumeirah</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">On Jumeirah Beach Road</div></div>
+        </div>
+        <a href="#book" class="btn terra" style="margin-top:34px;width:100%">Book an Appointment</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="journey">
+  <div class="wrap">
+    <div class="head"><div class="kicker rv">Your visit</div><h2 class="rv d1">Simple from start to finish.</h2><p class="lead rv d2">No confusion, no long waits on the phone. Here's what to expect.</p></div>
+    <div class="steps">
+      <div class="st rv"><div class="n">1</div><h3>Book</h3><p>Online in a minute, or call 04 349 3600.</p></div>
+      <div class="st rv d1"><div class="n">2</div><h3>Confirm</h3><p>Our reception confirms your time by phone.</p></div>
+      <div class="st rv d2"><div class="n">3</div><h3>Visit</h3><p>A warm welcome at Villa 327, Jumeirah Beach Road.</p></div>
+      <div class="st rv d3"><div class="n">4</div><h3>Follow-up</h3><p>We stay in touch about results and next steps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker rv" data-t="tk">Our doctors</div>
+      <h2 class="rv d1" data-t="th">Meet the people who care for you.</h2>
+    </div>
+    <div class="docs">
+      <div class="doc rv"><div class="mono pattern">AA</div><h3>Dr. Alia Almansoori</h3><p>Al Aliaa Polyclinic</p><span class="tag">Specialty &amp; photo to be added</span></div>
+      <div class="doc rv d1"><div class="mono pattern">MA</div><h3>Dr. Marya Al Mansoori</h3><p>Al Aliaa Polyclinic</p><span class="tag">Specialty &amp; photo to be added</span></div>
+      <div class="doc rv d2"><div class="mono" style="background:var(--terra)">+</div><h3>Our specialist team</h3><p>Gynaecology · Paediatrics · Dermatology · Dental</p><span class="tag">Full profiles in final site</span></div>
+    </div>
+    <p class="note">Concept note: each doctor gets a photo, qualifications, languages and DHA licence on the final website.</p>
+  </div>
+</section>
+
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="head"><div class="kicker rv">Patient stories</div><h2 class="rv d1">Words from our families.</h2></div>
+    <div class="rgrid">
+      <div class="rc feat rv"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“Dr. Alia Almansoori saved my life!”</p></div><div class="who"><span class="av">AT</span><div><b>Aina T.</b>Google review</div></div></div>
+      <div class="rc rv d1"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“Your professionalism and kindness truly make a difference.”</p></div><div class="who"><span class="av">A</span><div><b>Patient of Dr. Alia</b>Google review</div></div></div>
+      <div class="rc rv d2"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“High quality clinic… hygienic and has very friendly staff.”</p></div><div class="who"><span class="av">U</span><div><b>Local Guide</b>Google review</div></div></div>
+    </div>
+    <p class="rnote rv"><a href="https://www.google.com/maps/search/?api=1&query=Al+Aliaa+Polyclinic+Jumeirah+Dubai" target="_blank" rel="noopener">Read all reviews on Google →</a></p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div><div class="kicker rv">Questions</div><h2 class="rv d1">Good to know before you visit.</h2><p class="lead rv d2">Can't find your answer? Our reception team is happy to help.</p><a href="tel:+97143493600" class="btn solid rv d3" style="margin-top:26px">Call 04 349 3600</a></div>
+    <div class="rv d1">
+      <details class="q" open><summary>How do I book an appointment?</summary><p>Use the booking form on this page or call 04 349 3600. Reception will confirm your time by phone.</p></details>
+      <details class="q"><summary>Can my child and I be seen on the same day?</summary><p>Yes, with gynaecology and paediatrics in one clinic we can often arrange visits for mother and child together. Mention it when booking.</p></details>
+      <details class="q"><summary>Do you accept my insurance?</summary><p>Please call reception with your insurance card details and we'll check your coverage before your visit.</p></details>
+      <details class="q"><summary>What are your opening hours?</summary><p>We're open 9:00 AM – 9:00 PM. Please call to confirm timings on public holidays.</p></details>
+      <details class="q"><summary>Where exactly are you?</summary><p>Villa 327, Jumeirah Beach Road, Jumeira 2, Dubai. Tap "Get Directions" below to open Google Maps.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band2" style="padding-bottom:clamp(70px,8vw,110px)">
+  <div class="wrap"><div class="in pattern rv">
+    <div><h2>Your family's health, close to home.</h2><div class="arb">صحة عائلتك، بالقرب منك</div></div>
+    <div class="b"><a href="#book" class="btn terra">Book an Appointment</a><a href="tel:+97143493600" class="btn white">Call 04 349 3600</a></div>
+  </div></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="g rv">
+      <div class="info">
+        <div class="kicker">Find us</div>
+        <h2>Visit the clinic</h2>
+        <div class="rowi"><svg><use href="#i-pin"/></svg><div><b>Address</b><span>Villa 327, Jumeirah Beach Road<br>Jumeira 2, Dubai · <span class="ar-t">شارع شاطئ جميرا</span></span></div></div>
+        <div class="rowi"><svg><use href="#i-phone"/></svg><div><b>Phone</b><a href="tel:+97143493600">04 349 3600</a></div></div>
+        <div class="rowi"><svg><use href="#i-clock"/></svg><div style="flex:1"><b>Opening hours</b>
+          <table class="hours"><tr><td>Daily</td><td>9:00 AM – 9:00 PM</td></tr></table></div></div>
+        <a class="btn solid" style="margin-top:26px" href="https://www.google.com/maps/search/?api=1&query=Al+Aliaa+Polyclinic+Jumeirah+Dubai" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Get Directions</a>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=Al+Aliaa+Polyclinic,+Jumeirah+Beach+Road,+Dubai&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="book pattern" id="book">
+  <div class="wrap">
+    <div>
+      <div class="kicker rv">Appointments</div>
+      <h2 class="rv d1">Book your visit in under a minute.</h2>
+      <div class="arb rv d1">احجز موعدك الآن</div>
+      <p class="lead rv d2">Choose a department and a time that suits you — our reception will confirm by phone.</p>
+      <a class="btn white rv d3" style="margin-top:30px" href="tel:+97143493600"><svg><use href="#i-phone"/></svg>Prefer to call? 04 349 3600</a>
+    </div>
+    <form id="f" class="rv d2" novalidate>
+      <div id="fb" style="display:grid;gap:18px">
+        <h3>Request an appointment</h3>
+        <div class="row"><label>Full name<input type="text" placeholder="Your name"></label><label>Mobile<input type="tel" placeholder="05X XXX XXXX"></label></div>
+        <label>Department<select id="dep"><option>Gynaecology</option><option>Paediatrics</option><option>Dermatology</option><option>Aesthetics</option><option>Dental</option><option>Not sure</option></select></label>
+        <div class="row"><label>Preferred date<input type="date"></label><label>Time<select><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></div>
+        <button class="btn terra" type="submit">Request Appointment</button>
+        <small>Preview only — no details are sent.</small>
+      </div>
+      <div class="done" id="done"><div class="ok">✓</div><h3>Request received</h3><p style="color:var(--ink-2)">On the live website, reception gets this instantly and confirms by phone or WhatsApp.</p><button type="button" class="btn" id="back" style="margin-top:22px">Back</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a href="#top" class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5z"/></svg></span><span class="t"><span class="en">Al Aliaa Polyclinic</span><span class="arn">مجمع علياء الطبي</span></span></a>
+        <p style="margin-top:22px;max-width:34ch">A family clinic on Jumeirah Beach Road — women's health, children, skin, aesthetics and dental care.</p>
+        <div class="soc"><a href="https://instagram.com/alaliaapolyclinic" target="_blank" rel="noopener">IG</a><a href="tel:+97143493600" aria-label="Call">☎</a></div>
+      </div>
+      <div><h4>Departments</h4><a href="#departments">Gynaecology</a><a href="#departments">Paediatrics</a><a href="#departments">Dermatology</a><a href="#departments">Aesthetics</a><a href="#departments">Dental</a></div>
+      <div><h4>Clinic</h4><a href="#about">About Us</a><a href="#doctors">Our Doctors</a><a href="#book">Appointments</a><a href="#visit">Contact</a></div>
+      <div><h4>Contact</h4><p>Villa 327, Jumeirah Beach Road<br>Jumeira 2, Dubai, UAE</p><a href="tel:+97143493600" style="margin-top:10px">04 349 3600</a><p style="margin-top:8px">Open 9 AM – 9 PM</p></div>
+    </div>
+    <div class="f-bot"><span>© 2026 Al Aliaa Polyclinic · مجمع علياء الطبي</span><span>Website concept — preview only</span></div>
+  </div>
+</footer>
+
+<a class="call" href="tel:+97143493600"><svg><use href="#i-phone"/></svg><span>Call clinic</span></a>
+
+<script>
+var m=document.getElementById('mnav');
+document.getElementById('burger').onclick=function(){m.classList.add('open')};
+document.getElementById('close').onclick=function(){m.classList.remove('open')};
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-dep]').forEach(function(a){a.addEventListener('click',function(){
+  var v=a.getAttribute('data-dep'),s=document.getElementById('dep');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i;})});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fb').style.display='none';document.getElementById('done').style.display='block'});
+document.getElementById('back').onclick=function(){document.getElementById('fb').style.display='grid';document.getElementById('done').style.display='none'};
+var AR={n1:"الأقسام",n2:"من نحن",n3:"الأطباء",n4:"اتصل بنا",bk:"احجز موعداً",hk:"عيادة عائلية · شارع جميرا",h1:"نرعى عائلتك <em>كأنها عائلتنا.</em>",hp:"صحة المرأة، رعاية الأطفال، الجلدية، التجميل وطب الأسنان — تحت سقف واحد، مع أطباء يعرفونك بالاسم.",hb1:"احجز موعداً",c1:"النساء والتوليد",c2:"الأطفال",c3:"الجلدية",c4:"التجميل",c5:"الأسنان",on:"مفتوح اليوم · حتى ٩ مساءً",vh:"زورونا اليوم",vs:"احجز أونلاين أو اتصل بنا",hr:"من ٩ صباحاً إلى ٩ مساءً",hr2:"عيادات صباحية ومسائية",ph:"اتصل أو احجز أونلاين خلال دقيقة",pb:"احجز زيارتك",s1:"رعاية لكل العائلة",s1b:"الأمهات والأطفال والكبار",s2:"طبيبات",s2b:"رعاية مريحة وخاصة",s3:"نظافة وتعقيم",s3b:"بشهادة مرضانا",s4:"اهتمام شخصي",s4b:"أطباء يمنحونك الوقت",dk:"أقسامنا",dh:"كل ما تحتاجه عائلتك في مكان واحد.",dp:"لا داعي للتنقل بين العيادات — من متابعة الحمل إلى ثقب أذن طفلك إلى ابتسامة أجمل.",ak:"عن مجمع علياء",ah:"عيادة الحي التي تثق بها العائلات.",ap:"عيادة عائلية في جميرا — رعاية شخصية، بلا استعجال، وترحيب دائم.",tk:"أطباؤنا",th:"تعرّف على من يعتنون بك."};
+var EN={};document.querySelectorAll('[data-t]').forEach(function(el){EN[el.getAttribute('data-t')]=el.innerHTML});
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
+  var l=b.getAttribute('data-l');document.body.classList.toggle('ar',l==='ar');document.documentElement.lang=l;
+  document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-l')===l)});
+  document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');
+    if(l==='ar'&&AR[k]){var ic=el.querySelector('svg');el.innerHTML=(ic?ic.outerHTML:'')+AR[k]}else el.innerHTML=EN[k]});
+})});
+</script>
+</body>
+</html>

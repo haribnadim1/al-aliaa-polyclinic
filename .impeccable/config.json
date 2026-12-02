@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T22:10:35.557Z",
+        "reason": "agent decision: the red/navy diagonal stripes are the airmail envelope border, the committed world's signature (direction contract OWN-WORLD)"
+      }
+    ]
+  }
+}

@@ -1,605 +1,625 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Al Aliaa Polyclinic · مجمع علياء الطبي — Website Concept</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2212%22 fill=%22%231F4D44%22/%3E%3Cpath d=%22M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z%22 fill=%22white%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#E3EBF2">
+<title>Al Aliaa Polyclinic · مجمع علياء الطبي — Website preview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F2B705'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%231B2F55'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Kufi";src:url(fonts/kufi.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:"Hand";src:url(fonts/caveat.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Ruqaa";src:url(fonts/ruqaa.woff2) format("woff2");font-weight:700;font-display:swap}
+
 :root{
-  --cream:#FAF6EE; --cream-2:#F2EADC; --paper:#FFFDF8;
-  --green:#1F4D44; --green-2:#2D6B5E; --green-l:#E3EDE8;
-  --terra:#B4643C; --gold:#C9A66B;
-  --ink:#22302C; --ink-2:#5B6763; --line:#E2D8C6;
-  --serif:"Lora",Georgia,serif; --sans:"Source Sans 3","Segoe UI",Arial,sans-serif;
-  --ar:"Noto Naskh Arabic","Amiri",serif;
-  --pad:clamp(18px,4.5vw,64px);
+  --paper:#E3EBF2;        /* airmail envelope */
+  --sheet:#F3F6F9;        /* onionskin letter */
+  --sheet-line:#D3DEE8;
+  --navy:#1B2F55;         /* postal ink */
+  --navy-2:#3D5379;
+  --red:#C2272D;          /* airmail red */
+  --red-d:#A11E24;
+  --yellow:#F2B705;       /* the clinic's card */
+  --green:#1D7149;
+  --blue:#1F5FA8;
+  --cancel:#23262E;
+  --ink-2:#4A5A73;
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --ar:"Kufi","Geeza Pro","Noto Kufi Arabic",sans-serif;
+  --hand:"Hand","Bradley Hand",cursive;
+  --ruqaa:"Ruqaa","Kufi",serif;
+  --frame:14px;
+  --pad:clamp(20px,4vw,64px);
+  --ease:cubic-bezier(.16,1,.3,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{background:var(--cream);color:var(--ink);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--green)}
-h2{font-size:clamp(34px,4vw,52px)}
-.kicker{font:600 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
-.lead{font-size:clamp(17px,1.3vw,20px);color:var(--ink-2);max-width:56ch}
-section{padding:clamp(80px,9vw,120px) 0}
-.ar-t{font-family:var(--ar)}
+html{scroll-behavior:smooth;scroll-padding-top:24px;scrollbar-color:var(--navy-2) var(--paper)}
+body{
+  background:var(--paper);color:var(--navy);
+  font:400 17px/1.6 var(--sans);font-stretch:100%;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;caret-color:var(--red);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .18  0 0 0 0 .33  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--yellow);color:var(--navy)}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px dashed var(--red);outline-offset:3px}
+[lang=ar],.ar{font-family:var(--ar)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:6px;font:600 16px/1 var(--sans);border:2px solid var(--green);color:var(--green);background:none;cursor:pointer;transition:all .25s}
-.btn:hover{background:var(--green);color:#fff}
-.btn.solid{background:var(--green);color:#fff}
-.btn.solid:hover{background:var(--green-2);border-color:var(--green-2)}
-.btn.terra{background:var(--terra);border-color:var(--terra);color:#fff}
-.btn.terra:hover{background:#9C5431;border-color:#9C5431}
-.btn.white{border-color:#fff;color:#fff}.btn.white:hover{background:#fff;color:var(--green)}
-.btn svg{width:19px;height:19px}
+/* The airmail border frames the whole screen */
+.frame{position:fixed;inset:0;z-index:90;pointer-events:none;padding:var(--frame);
+  background:repeating-linear-gradient(-45deg,var(--red) 0 16px,#F3F6F9 16px 24px,var(--navy) 24px 40px,#F3F6F9 40px 48px);
+  -webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 
-/* pattern */
-.pattern{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C9A66B' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M40 4 L49 31 L76 40 L49 49 L40 76 L31 49 L4 40 L31 31 Z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Cpath d='M0 0 L12 12 M80 0 L68 12 M0 80 L12 68 M80 80 L68 68'/%3E%3C/g%3E%3C/svg%3E")}
+.preview{position:relative;z-index:5;margin:var(--frame) var(--frame) 0;background:var(--navy);color:#DCE6F0;text-align:center;font:500 12.5px/1.4 var(--sans);letter-spacing:.02em;padding:7px 12px}
+.preview a{color:var(--yellow);text-decoration-thickness:1px;text-underline-offset:3px}
 
-.ribbon{background:#13332D;color:#CFE0D9;text-align:center;font:500 12px/1.4 var(--sans);letter-spacing:.06em;padding:8px 14px}
-.topbar{background:var(--green);color:#E4EEE9;font-size:15px}
-.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:44px;gap:16px}
-.topbar .g{display:flex;gap:26px;align-items:center}
-.topbar svg{width:15px;height:15px;vertical-align:-2px;margin-right:6px;opacity:.8}
+.wrap{max-width:1240px;margin:0 auto;padding:0 calc(var(--pad) + var(--frame))}
 
-header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(31,77,68,.05)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:90px;gap:24px}
-.logo{display:flex;align-items:center;gap:14px}
-.mark{width:54px;height:54px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;flex:none;box-shadow:inset 0 0 0 3px var(--paper),0 0 0 2px var(--gold)}
-.mark svg{width:28px;height:28px}
-.logo .t{display:flex;flex-direction:column;line-height:1.1}
-.logo .en{font:600 22px/1.1 var(--serif);color:var(--green)}
-.logo .arn{font:600 19px/1.3 var(--ar);color:var(--terra)}
-.links{display:flex;gap:34px;font-weight:500;font-size:16px}
-.links a{padding:6px 0;border-bottom:2px solid transparent;transition:.25s}
-.links a:hover{border-color:var(--terra);color:var(--green)}
-.navr{display:flex;align-items:center;gap:14px}
-.lang{border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex}
-.lang button{background:none;border:0;padding:10px 14px;cursor:pointer;font:600 14px/1 var(--sans);color:var(--ink-2)}
-.lang button[data-l=ar]{font-family:var(--ar);font-size:16px}
-.lang button.on{background:var(--green);color:#fff}
-.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
-.burger span{display:block;width:26px;height:2px;background:var(--green);margin:6px auto;border-radius:2px}
-.mnav{position:fixed;inset:0;background:var(--paper);z-index:80;padding:24px var(--pad);display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .3s}
-.mnav.open{opacity:1;pointer-events:auto}
-.mnav .x{align-self:flex-end;background:none;border:0;font:300 42px/1 var(--sans);cursor:pointer;color:var(--green)}
-.mnav a.l{font:500 32px/1.5 var(--serif);color:var(--green);border-bottom:1px solid var(--line);padding:10px 0}
+/* ================= ENVELOPE (first viewport) ================= */
+.envelope{position:relative;overflow-x:clip;min-height:calc(100svh - 34px);padding-block:clamp(26px,3.2vw,44px) clamp(30px,3vw,44px);display:flex;flex-direction:column}
+.env-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.sender{display:flex;gap:14px;align-items:flex-start;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.sender .mark{width:44px;height:44px;flex:none;background:var(--yellow);display:grid;place-items:center;border-radius:4px}
+.sender b{display:block;color:var(--navy);font-weight:750;font-stretch:85%;font-size:17px;letter-spacing:.01em;text-transform:uppercase}
+.sender .ar{display:block;color:var(--navy);font-size:16px;font-weight:600;line-height:1.5}
+.env-tools{display:flex;align-items:center;gap:10px}
+.lang{font:700 15px/1 var(--ar);color:var(--navy);border:1.5px solid var(--navy);padding:9px 14px;border-radius:2px;background:transparent;transition:background .2s,color .2s}
+.lang:hover{background:var(--navy);color:var(--paper)}
+.callbtn{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:15px;text-decoration:none;color:var(--navy);padding:9px 4px}
+.callbtn svg{width:18px;height:18px}
 
-/* hero */
-.hero{padding:clamp(56px,7vw,96px) 0 clamp(70px,8vw,110px);position:relative}
-.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(36px,5vw,80px);align-items:center}
-.hero .arb{font:700 clamp(30px,3.2vw,44px)/1.4 var(--ar);color:var(--terra);margin:18px 0 6px}
-.hero h1{font-size:clamp(42px,5vw,68px);margin-bottom:22px}
-.hero h1 em{color:var(--terra);font-style:italic}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.chips span{background:var(--green-l);color:var(--green);padding:8px 14px;border-radius:30px;font-size:15px;font-weight:500}
-.panel{border-radius:14px;color:#fff;padding:clamp(30px,4vw,48px);position:relative;overflow:hidden;box-shadow:0 30px 60px -20px rgba(31,77,68,.45)}
-.panel .arch{position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(201,166,107,.35)}
-.panel h3{color:#fff;font-size:30px;margin-bottom:6px}
-.panel .sub{color:#CFE0D9;font-size:16px;margin-bottom:26px}
-.prow{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid rgba(255,255,255,.15)}
-.prow .ic{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;flex:none}
-.prow .ic svg{width:21px;height:21px}
-.prow b{display:block;font-weight:600;font-size:17px}
-.prow span{color:#CFE0D9;font-size:15px}
-.panel .btn{margin-top:22px;width:100%}
-.open-now{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:30px;font-size:13px;font-weight:600;letter-spacing:.04em;margin-bottom:18px}
-.open-now i{width:8px;height:8px;border-radius:50%;background:#7DDBA3;box-shadow:0 0 0 4px rgba(125,219,163,.25)}
+.postmark{position:absolute;right:calc(var(--pad) + var(--frame) + 30px);top:clamp(150px,15vw,215px);width:200px;height:124px;z-index:2;color:var(--cancel);opacity:.86;mix-blend-mode:multiply;transform-origin:70% 50%}
+.postmark.hit{animation:cancel .7s var(--ease) both .25s}
+@keyframes cancel{0%{opacity:0;transform:scale(1.35) rotate(-14deg);filter:blur(3px)}55%{opacity:.95}100%{opacity:.86;transform:scale(1) rotate(-8deg);filter:blur(0)}}
 
-/* strip */
-.strip{background:var(--paper);border-block:1px solid var(--line);padding:0}
-.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.strip .s{padding:30px 24px;display:flex;gap:16px;align-items:center;border-left:1px solid var(--line)}
-.strip .s:first-child{border-left:0;padding-left:0}
-.strip svg{width:34px;height:34px;flex:none;color:var(--terra)}
-.strip b{display:block;font:600 19px/1.2 var(--serif);color:var(--green)}
-.strip span{font-size:15px;color:var(--ink-2)}
+.env-body{flex:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,70px);align-items:end;margin-top:clamp(18px,2.5vw,30px)}
+.address{position:relative;min-width:0}
+.to{font:600 clamp(26px,2.4vw,34px)/1.1 var(--hand);color:var(--blue);transform:rotate(-2deg);transform-origin:left;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;margin-bottom:clamp(14px,1.6vw,22px)}
+.to .ar-hand{font:700 clamp(22px,2vw,28px)/1.4 var(--ruqaa);color:var(--blue)}
+h1{font-weight:820;font-stretch:70%;font-size:clamp(46px,5.6vw,84px);line-height:.94;letter-spacing:-.012em;text-transform:uppercase;color:var(--navy);text-wrap:balance;max-width:13ch}
+h1 .red{color:var(--red)}
+.h1-ar{font:700 clamp(22px,2.1vw,30px)/1.6 var(--ar);color:var(--navy-2);margin-top:12px}
+.lede{font-size:clamp(16px,1.25vw,18.5px);color:var(--ink-2);max-width:46ch;margin-top:16px}
 
-/* departments */
-.head{text-align:center;max-width:760px;margin:0 auto 56px}
-.head h2{margin:16px 0 16px}
-.head .lead{margin:0 auto}
-.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.dep{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:34px 30px;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
-.dep:hover{transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(31,77,68,.35);border-color:var(--gold)}
-.dep .ic{width:64px;height:64px;border-radius:50%;background:var(--green-l);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
-.dep .ic svg{width:32px;height:32px;color:var(--green)}
-.dep h3{font-size:25px;margin-bottom:2px}
-.dep .arn{font:600 18px/1.6 var(--ar);color:var(--terra);margin-bottom:10px}
-.dep p{font-size:16px;color:var(--ink-2)}
-.dep a{display:inline-block;margin-top:18px;font-weight:600;color:var(--green);border-bottom:2px solid var(--gold)}
-.dep.cta{background:var(--terra);border-color:var(--terra);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
-.dep.cta h3{color:#fff;font-size:28px}
-.dep.cta p{color:#F6E3D6;margin-top:10px}
+/* Stamps */
+.stamps{display:flex;gap:12px;margin-top:clamp(20px,2.4vw,30px);flex-wrap:wrap}
+.stamp{display:block;--r:4px;--tint:var(--yellow);--fg:var(--navy);position:relative;width:104px;padding:7px;background:#FBFCFD;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,radial-gradient(var(--r) at 50% 50%,#0000 96%,#000) -5px -5px/10px 10px round;
+          mask:linear-gradient(#000 0 0) content-box,radial-gradient(var(--r) at 50% 50%,#0000 96%,#000) -5px -5px/10px 10px round;
+  filter:drop-shadow(0 2px 3px rgba(27,47,85,.18));transition:transform .45s var(--ease),filter .45s var(--ease);transform:rotate(var(--rot,0deg))}
+.stamp-wrap{position:relative;display:block;padding:0;transition:transform .45s var(--ease)}
+.stamp-wrap:hover .stamp,.stamp-wrap:focus-visible .stamp{transform:translateY(-6px) rotate(0deg)}
+.stamp-wrap:hover{filter:drop-shadow(0 12px 14px rgba(27,47,85,.2))}
+.stamp-in>span:last-child{display:block}.stamp-in .en,.stamp-in .ar,.stamp-in .mini{display:block}
+.stamp-in{background:var(--tint);color:var(--fg);aspect-ratio:4/5;padding:8px 8px 7px;display:flex;flex-direction:column;justify-content:space-between;outline:1px solid color-mix(in srgb,var(--fg) 30%,transparent);outline-offset:-4px}
+.stamp-in svg{width:34px;height:34px;align-self:center;margin-top:4px}
+.stamp-in .en{font-weight:780;font-stretch:70%;font-size:13.5px;line-height:1.05;text-transform:uppercase;letter-spacing:.02em}
+.stamp-in .ar{font-size:12px;font-weight:600;line-height:1.5}
+.stamp-in .mini{font-size:7.5px;font-weight:700;letter-spacing:.12em;font-stretch:80%;text-transform:uppercase}
+.stamp-wrap[aria-pressed=true]{opacity:.28;filter:grayscale(.6)}
+.s-yellow{--tint:#F2B705;--fg:#1B2F55}.s-green{--tint:#1D7149;--fg:#F3F6F9}.s-red{--tint:#C2272D;--fg:#FBF3F3}.s-blue{--tint:#1F5FA8;--fg:#F3F6F9}.s-navy{--tint:#1B2F55;--fg:#F2B705}
 
-/* about */
-.about{background:var(--cream-2)}
-.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
-.about h2{margin:16px 0 22px}
-.values{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
-.values div{background:var(--paper);border-radius:10px;padding:22px;border:1px solid var(--line)}
-.values b{display:block;font:600 19px/1.3 var(--serif);color:var(--green);margin-bottom:4px}
-.values span{font-size:15px;color:var(--ink-2)}
-.quote{border-radius:14px;padding:clamp(34px,4vw,54px);color:#fff;position:relative}
-.quote .qm{font:400 120px/0.6 var(--serif);color:var(--gold);display:block;height:50px}
-.quote p{font:400 italic clamp(24px,2.4vw,32px)/1.4 var(--serif);margin:10px 0 24px}
-.quote .who{display:flex;align-items:center;gap:14px;font-size:15px;color:#CFE0D9}
-.quote .who b{color:#fff;display:block;font-size:16px}
-.stars{color:var(--gold);letter-spacing:2px;font-size:18px}
-.quote2{margin-top:20px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px 30px}
-.quote2 p{font:italic 400 21px/1.5 var(--serif);color:var(--ink)}
-.quote2 small{display:block;margin-top:12px;color:var(--ink-2);font-size:14px}
+/* Booking slip (the address label) */
+.slip{position:relative;align-self:end;background:var(--sheet);padding:clamp(22px,2.2vw,30px);box-shadow:0 1px 0 rgba(27,47,85,.08),0 18px 36px -18px rgba(27,47,85,.35)}
+.slip h2{font-weight:800;font-stretch:75%;font-size:28px;line-height:1;text-transform:uppercase;letter-spacing:.005em;max-width:12ch}
+.slip .sub{font-size:14.5px;color:var(--ink-2);margin:8px 0 18px;max-width:30ch}
+.slot{position:absolute;top:18px;right:18px;width:84px;height:100px;border:1.5px dashed var(--navy-2);display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.3;color:var(--ink-2);font-weight:600;letter-spacing:.03em;text-transform:uppercase;padding:6px}
+.slot .stamp{width:84px;position:absolute;inset:-1.5px;transform:rotate(4deg)}
+.slot .stamp .stamp-in svg{width:26px;height:26px}
+.slot .stamp .stamp-in .en{font-size:11px}
+.slot .stamp .stamp-in .ar{font-size:10px}
+.slot .stamp.drop{animation:drop .55s var(--ease) both}
+@keyframes drop{from{transform:translateY(-40px) rotate(-12deg) scale(1.15);opacity:0}to{transform:rotate(4deg);opacity:1}}
+.field{margin-top:14px}
+.field>span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:7px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--navy-2);padding:8px 12px;font-size:14.5px;font-weight:600;line-height:1;border-radius:2px;background:transparent;transition:background .2s,color .2s,border-color .2s}
+.chip small{font-weight:500;opacity:.75;margin-left:4px}
+.chip:hover{border-color:var(--navy)}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--sheet)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.inp{width:100%;font:500 16px/1.2 var(--sans);color:var(--navy);background:transparent;border:0;border-bottom:1.5px solid var(--navy-2);padding:8px 0;border-radius:0;outline:none}
+.inp::placeholder{color:#5B6A80}
+.inp:focus{border-bottom-color:var(--red)}
+.inp[aria-invalid=true]{border-bottom-color:var(--red)}
+.err{color:var(--red-d);font-size:13px;font-weight:600;margin-top:10px;min-height:18px}
+.send{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;font:700 16px/1 var(--sans);font-stretch:90%;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .2s,transform .2s var(--ease),box-shadow .2s}
+.btn svg{width:18px;height:18px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 18px -10px rgba(194,39,45,.9)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-1px)}
+.btn-line{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:var(--sheet)}
+.fine{font-size:12px;color:var(--ink-2);margin-top:10px}
+.posted{display:none;padding:6px 0 2px}
+.posted h3{font-weight:800;font-stretch:75%;font-size:30px;line-height:1;text-transform:uppercase}
+.posted p{color:var(--ink-2);margin-top:8px;font-size:15px;max-width:34ch}
+.posted .sum{font:600 22px/1.3 var(--hand);color:var(--blue);margin-top:10px}
+.slip-cancel{position:absolute;left:30%;top:34%;width:240px;height:140px;color:var(--cancel);opacity:0;pointer-events:none;mix-blend-mode:multiply}
+.slip.sent .slip-cancel{animation:cancel .65s var(--ease) both}
+.slip.sent .slip-form{display:none}.slip.sent .posted{display:block}
 
-/* doctors */
-.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.doc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:36px 30px;text-align:center}
-.mono{width:112px;height:112px;border-radius:50%;margin:0 auto 22px;display:flex;align-items:center;justify-content:center;font:500 38px/1 var(--serif);color:#fff;box-shadow:inset 0 0 0 4px var(--paper),0 0 0 2px var(--gold)}
-.doc h3{font-size:24px}
-.doc p{color:var(--ink-2);font-size:15px;margin-top:6px}
-.doc .tag{display:inline-block;margin-top:14px;background:var(--green-l);color:var(--green);font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px}
-.note{text-align:center;margin-top:28px;font-size:14px;color:var(--ink-2)}
+/* ================= LETTER ================= */
+section{position:relative}
+.letter-sec{padding:clamp(70px,8vw,120px) 0}
+.letter{background:var(--sheet);max-width:1060px;margin:0 auto;padding:clamp(30px,5vw,72px);box-shadow:0 30px 60px -30px rgba(27,47,85,.35);transform:rotate(-.6deg)}
+.letter-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px)}
+.letter .dear{font:600 30px/1 var(--hand);color:var(--blue);margin-bottom:12px}
+.letter p{font-size:17.5px;line-height:1.75;max-width:62ch}
+.letter p+p{margin-top:14px}
+.letter p+p{margin-top:0}
+.letter .ar-col{direction:rtl;text-align:right}
+.letter .ar-col .dear{font:700 28px/1.2 var(--ruqaa)}
+.letter .ar-col p{font-family:var(--ar);font-size:16.5px;line-height:1.9}
+.sign{font:600 28px/1.1 var(--hand);color:var(--blue);margin-top:16px}
+.ar-col .sign{font:700 24px/1.4 var(--ruqaa)}
 
-/* visit */
-.visit{background:var(--paper);border-top:1px solid var(--line)}
-.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--cream)}
-.visit .info{padding:clamp(32px,4vw,56px)}
-.visit h2{margin:14px 0 30px}
-.rowi{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.rowi svg{width:24px;height:24px;color:var(--terra);flex:none;margin-top:3px}
-.rowi b{display:block;color:var(--green);font-weight:600}
-.rowi span,.rowi a{color:var(--ink-2);font-size:17px}
-.hours{width:100%;font-size:16px;border-collapse:collapse;margin-top:4px}
-.hours td{padding:3px 0;color:var(--ink-2)}
-.hours td:last-child{text-align:right;color:var(--ink)}
-.map{position:relative;min-height:520px;background:var(--green-l)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* ================= STAMP SHEET ================= */
+.sheet-sec{padding:clamp(40px,6vw,90px) 0 clamp(70px,8vw,120px)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,3vw,40px)}
+h2.big{font-weight:820;font-stretch:72%;font-size:clamp(38px,4.6vw,66px);line-height:.95;text-transform:uppercase;letter-spacing:-.008em;max-width:14ch;text-wrap:balance}
+.sec-head .ar{font-size:clamp(18px,1.6vw,24px);font-weight:700;color:var(--navy-2);line-height:1.6}
+.sec-head p{max-width:40ch;color:var(--ink-2)}
+.sheet{background:#FBFCFD;padding:clamp(16px,2vw,26px);box-shadow:0 24px 50px -28px rgba(27,47,85,.4)}
+.selvage{display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);font-stretch:85%;padding:0 4px 12px;border-bottom:1px dashed #C4D1DD;margin-bottom:16px}
+.sheet-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(10px,1.4vw,18px)}
+.dept{text-align:left}
+.dept .stamp{width:100%;--r:5px;padding:9px;-webkit-mask-size:auto,12px 12px;mask-size:auto,12px 12px;-webkit-mask-position:0 0,-6px -6px;mask-position:0 0,-6px -6px}
+.dept .stamp-in{aspect-ratio:4/5;padding:14px}
+.dept .stamp-in svg{width:clamp(44px,4.2vw,62px);height:clamp(44px,4.2vw,62px);margin-top:10px}
+.dept .stamp-in .en{font-size:clamp(15px,1.4vw,20px)}
+.dept .stamp-in .ar{font-size:clamp(13px,1.1vw,16px)}
+.dept .stamp-in .mini{font-size:11px;letter-spacing:.08em}
+.dept:hover .stamp,.dept:focus-visible .stamp{transform:translateY(-5px)}
+.dept-info{margin-top:16px;padding:18px 20px;background:var(--sheet);display:none;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.dept-info.on{display:grid;animation:fadeup .4s var(--ease)}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dept-info h3{font-weight:800;font-stretch:75%;font-size:24px;text-transform:uppercase;line-height:1.1}
+.dept-info p{color:var(--ink-2);font-size:16px;margin-top:4px;max-width:60ch}
+.dept[aria-expanded=true] .stamp-in{outline:3px solid var(--fg);outline-offset:-7px}
 
-/* booking */
-.book{color:#fff}
-.book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,80px);align-items:center}
-.book h2{color:#fff;margin:16px 0 18px}
-.book .kicker{color:var(--gold)}
-.book .lead{color:#D6E5DF}
-.book .arb{font:700 30px/1.5 var(--ar);color:var(--gold);margin-top:6px}
-form{background:var(--paper);color:var(--ink);border-radius:14px;padding:clamp(28px,3.5vw,44px);display:grid;gap:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
-form h3{font-size:28px}
-form label{font-weight:600;font-size:14px;color:var(--green);display:grid;gap:8px}
-form input,form select{font:400 17px/1.2 var(--sans);padding:14px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);outline:none;width:100%;-webkit-appearance:none;appearance:none}
-form input:focus,form select:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-l)}
-form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-form small{color:var(--ink-2);font-size:13px;text-align:center}
-.done{display:none;text-align:center;padding:30px 0}
-.done .ok{width:70px;height:70px;border-radius:50%;background:var(--green-l);color:var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:34px}
+/* ================= POSTCARDS ================= */
+.cards-sec{padding:clamp(70px,8vw,120px) 0;background:var(--navy);color:var(--sheet)}
+.cards-sec h2.big{color:var(--sheet)}
+.cards-sec .sec-head .ar{color:#B8C7DA}
+.postcards{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(16px,2vw,26px);align-items:start}
+.pc{background:var(--sheet);color:var(--navy);padding:22px 22px 20px;display:grid;grid-template-columns:1fr 1px .62fr;gap:16px;min-height:230px;box-shadow:0 26px 40px -24px rgba(0,0,0,.55)}
+.pc:nth-child(1){transform:rotate(-1.6deg)}.pc:nth-child(2){transform:rotate(1.2deg);margin-top:34px}.pc:nth-child(3){transform:rotate(-.8deg);margin-top:12px}
+.pc .msg{font:600 clamp(23px,1.9vw,28px)/1.15 var(--hand);color:var(--blue)}
+.pc:first-child .msg{font-size:clamp(30px,2.6vw,40px)}
+.pc .rule{background:#C4D1DD}
+.pc .addr{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.pc .mini-stamp{align-self:flex-end;width:42px;height:50px;background:var(--yellow);outline:2px dotted #FBFCFD;outline-offset:-4px}
+.pc .mini-stamp.g{background:var(--green)}.pc .mini-stamp.r{background:var(--red)}
+.pc .lines span{display:block;border-bottom:1px solid #C4D1DD;font-size:12.5px;line-height:24px;color:var(--ink-2)}
+.pc .stars{display:flex;gap:2px;color:var(--yellow)}
+.pc .stars svg{width:14px;height:14px}
 
-/* footer */
-footer{background:#13332D;color:#B8CCC4;font-size:16px}
-.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:44px;padding:80px 0 56px}
-footer .logo .en{color:#fff}
-footer .logo .arn{color:var(--gold)}
-footer h4{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
-footer a{display:block;padding:4px 0}
-footer a:hover{color:#fff}
-.soc{display:flex;gap:10px;margin-top:24px}
-.soc a{width:42px;height:42px;border-radius:50%;border:1px solid #2F5249;display:flex;align-items:center;justify-content:center;padding:0;font-size:13px;font-weight:600}
-.soc a:hover{background:var(--gold);border-color:var(--gold);color:#13332D}
-.f-bot{border-top:1px solid #244740;padding:24px 0 30px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+/* ================= DOCTORS ================= */
+.docs-sec{padding:clamp(70px,8vw,120px) 0 clamp(40px,5vw,60px)}
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px);max-width:900px}
+.doc{background:var(--sheet);padding:24px 26px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;border:1.5px solid var(--navy)}
+.doc .seal{width:76px;height:76px;border-radius:50%;border:2px solid var(--navy);display:grid;place-items:center;font-weight:800;font-stretch:70%;font-size:26px;position:relative}
+.doc .seal::after{content:"";position:absolute;inset:5px;border-radius:50%;border:1px dashed var(--navy-2)}
+.doc h3{font-weight:800;font-stretch:80%;font-size:22px;line-height:1.15;text-transform:uppercase}
+.doc p{font-size:14.5px;color:var(--ink-2)}
+.doc .ar{font-size:15px;font-weight:600;color:var(--navy-2)}
+.note{font-size:13.5px;color:var(--ink-2);margin-top:16px;max-width:60ch}
 
-.call{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--terra);color:#fff;padding:15px 22px 15px 16px;border-radius:50px;box-shadow:0 12px 28px rgba(0,0,0,.22);font-weight:600;font-size:15px;transition:transform .25s}
-.call:hover{transform:translateY(-3px)}
-.call svg{width:22px;height:22px}
+/* ================= FIND US ================= */
+.find-sec{padding:clamp(50px,6vw,90px) 0}
+.find{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--sheet);box-shadow:0 30px 60px -30px rgba(27,47,85,.35)}
+.find-info{padding:clamp(26px,3.6vw,52px)}
+.find-info h2.big{font-size:clamp(34px,3.6vw,52px)}
+.landmarks{list-style:none;margin:24px 0 26px;display:grid;gap:0}
+.landmarks li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--sheet-line);font-size:16.5px}
+.landmarks li:last-child{border-bottom:1px solid var(--sheet-line)}
+.landmarks svg{width:20px;height:20px;color:var(--red);margin-top:3px}
+.landmarks b{font-weight:700}
+.landmarks .ar{display:block;font-size:14.5px;color:var(--ink-2);direction:rtl;text-align:left}
+.map{position:relative;min-height:420px;background:var(--paper);border-left:10px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--red) 0 10px,var(--sheet) 10px 15px,var(--navy) 15px 25px,var(--sheet) 25px 30px) 10}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.7) contrast(.95)}
 
-
-/* --- v1.5 additions --- */
-.mc{padding:0;background:var(--paper)}
-.mc .g{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
-.mc .art{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:50px}
-.mc .art .rings{position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid rgba(201,166,107,.35);box-shadow:0 0 0 60px rgba(255,255,255,.03),0 0 0 120px rgba(255,255,255,.025)}
-.mc .art .big{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:380px;width:100%}
-.mc .art .big div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px 18px;color:#fff;backdrop-filter:blur(2px)}
-.mc .art .big svg{width:30px;height:30px;color:var(--gold);margin-bottom:10px}
-.mc .art .big b{display:block;font:500 19px/1.25 var(--serif)}
-.mc .art .big span{font-size:14px;color:#CFE0D9}
-.mc .txt{padding:clamp(44px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
-.mc h2{margin:14px 0 18px}
-.ticks{list-style:none;display:grid;gap:12px;margin:26px 0 32px}
-.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:17px}
-.ticks li::before{content:"";flex:none;margin-top:7px;width:18px;height:18px;border-radius:50%;background:var(--green-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F4D44' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat}
-.dep ul{list-style:none;margin-top:12px;display:grid;gap:6px}
-.dep ul li{font-size:15px;color:var(--ink-2);padding-left:16px;position:relative}
-.dep ul li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
-.journey .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
-.journey .steps::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
-.st{text-align:center;position:relative}
-.st .n{width:76px;height:76px;border-radius:50%;margin:0 auto 20px;background:var(--paper);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;font:600 28px/1 var(--serif);color:var(--green);position:relative;z-index:1}
-.st h3{font-size:23px;margin-bottom:8px}
-.st p{font-size:16px;color:var(--ink-2);max-width:24ch;margin:0 auto}
-.reviews{background:var(--cream-2)}
-.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.rc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
-.rc p{font:italic 400 20px/1.5 var(--serif);color:var(--ink)}
-.rc .who{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink-2)}
-.rc .av{width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--serif)}
-.rc .who b{display:block;color:var(--ink);font-size:15px}
-.rc.feat{background:var(--green);border-color:var(--green)}
-.rc.feat p{color:#fff;font-size:24px}
-.rc.feat .who{color:#CFE0D9}.rc.feat .who b{color:#fff}.rc.feat .av{background:var(--gold);color:#13332D}
-.rnote{text-align:center;margin-top:30px}
-.rnote a{font-weight:600;color:var(--green);border-bottom:2px solid var(--gold)}
-.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px);align-items:start}
-.faq h2{margin:14px 0 18px}
-details.q{border-bottom:1px solid var(--line);padding:4px 0}
-details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:500 21px/1.35 var(--serif);color:var(--green)}
+/* ================= P.S. ================= */
+.ps-sec{padding:clamp(40px,5vw,70px) 0 clamp(70px,8vw,110px)}
+.ps{max-width:900px}
+.ps-title{font:600 44px/1 var(--hand);color:var(--red);margin-bottom:10px}
+details.q{border-top:1.5px solid var(--navy)}
+details.q:last-child{border-bottom:1.5px solid var(--navy)}
+details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:750;font-stretch:85%;font-size:clamp(18px,1.6vw,22px);text-transform:uppercase;letter-spacing:.01em}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font:300 22px/1 var(--sans);transition:transform .25s,background .25s}
-details.q[open] summary::after{transform:rotate(45deg);background:var(--green-l)}
-details.q p{padding:0 0 22px;color:var(--ink-2);font-size:17px;max-width:60ch}
-.band2{padding:0}
-.band2 .in{border-radius:18px;padding:clamp(40px,5vw,70px);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin:0 auto}
-.band2 h2{color:#fff;font-size:clamp(30px,3.4vw,44px);max-width:20ch}
-.band2 .arb{font:700 24px/1.5 var(--ar);color:var(--gold);margin-top:6px}
-.band2 .b{display:flex;gap:12px;flex-wrap:wrap}
-@media (max-width:1040px){.mc .g,.faq .wrap{grid-template-columns:1fr}.mc .art{min-height:420px}.rgrid{grid-template-columns:1fr 1fr}.rc.feat{grid-column:span 2}.journey .steps{grid-template-columns:1fr 1fr;row-gap:40px}.journey .steps::before{display:none}}
-@media (max-width:620px){.rgrid{grid-template-columns:1fr}.rc.feat{grid-column:auto}.journey .steps{grid-template-columns:1fr}.band2 .b .btn{width:100%}.mc .art{padding:40px 20px}}
+details.q summary svg{width:22px;height:22px;flex:none;transition:transform .3s var(--ease)}
+details.q[open] summary svg{transform:rotate(45deg)}
+details.q p{padding:0 0 22px;color:var(--ink-2);max-width:62ch}
 
-.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
-.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+/* ================= BACK OF ENVELOPE ================= */
+.back{position:relative;background:var(--navy);color:var(--sheet);padding:clamp(70px,9vw,130px) 0 calc(clamp(40px,5vw,60px) + var(--frame) + 70px);overflow:hidden}
+.flap{position:absolute;left:0;right:0;top:0;height:clamp(70px,9vw,130px);background:var(--paper);clip-path:polygon(0 0,100% 0,50% 100%)}
+.back-in{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px);align-items:end;margin-top:clamp(30px,4vw,60px)}
+.back h2.big{color:var(--sheet);max-width:12ch}
+.back .ar-h{font:700 clamp(22px,2vw,30px)/1.6 var(--ar);color:var(--yellow);margin-top:10px}
+.contact{display:grid;gap:0}
+.contact a,.contact div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(243,246,249,.2);text-decoration:none;font-size:clamp(17px,1.5vw,21px);font-weight:650}
+.contact a:hover b{color:var(--yellow)}
+.contact span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9FB2CA;padding-top:6px}
+.back .btn-red{margin-top:28px}
+.foot{position:relative;margin-top:clamp(50px,6vw,80px);padding-top:22px;border-top:1px solid rgba(243,246,249,.2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#9FB2CA}
+
+/* Mobile action bar */
+.mbar{display:none}
 
 /* Arabic mode */
-body.ar{direction:rtl}
-body.ar,body.ar h1,body.ar h2,body.ar h3,body.ar .btn,body.ar .kicker,body.ar .lead,body.ar p,body.ar b,body.ar span,body.ar a,body.ar label,body.ar td{font-family:var(--ar)}
-body.ar .kicker{letter-spacing:0}
-body.ar .strip .s:first-child{padding-left:24px;padding-right:0;border-left:1px solid var(--line)}
-body.ar .strip .s:last-child{border-left:0}
-body.ar .hours td:last-child{text-align:left}
-body.ar .call{right:auto;left:22px}
+body.rtl{direction:rtl}
+body.rtl h1,body.rtl h2.big,body.rtl .slip h2,body.rtl .lede,body.rtl .sec-head p,body.rtl .btn,body.rtl .field>span,body.rtl .chip,body.rtl details.q summary,body.rtl .fine,body.rtl .callbtn{font-family:var(--ar);text-transform:none;letter-spacing:0;font-stretch:100%}
+body.rtl h1{font-size:clamp(38px,4.6vw,70px);line-height:1.3;font-weight:800}
+body.rtl h2.big{line-height:1.35;font-weight:800}
+body.rtl .slot{right:auto;left:18px}
+body.rtl .postmark{right:auto;left:0}
+body.rtl .to{transform-origin:right}
+body.rtl .ar-hand,body.rtl .h1-ar{display:none}
+.callbtn,.contact b,.ltr{direction:ltr;unicode-bidi:isolate}
 
-@media (max-width:1040px){
-  .links,.navr .btn,.topbar .hide{display:none}
-  .burger{display:block}
-  .hero .wrap,.about .wrap,.visit .g,.book .wrap{grid-template-columns:1fr}
-  .strip .wrap{grid-template-columns:1fr 1fr}
-  .strip .s{padding:24px 16px}
-  .strip .s:nth-child(3){border-left:0;padding-left:0}
-  .strip .s:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .deps{grid-template-columns:1fr 1fr}
-  .docs{grid-template-columns:1fr 1fr}
-  .f-top{grid-template-columns:1fr 1fr}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+@media (max-width:1020px){
+  .env-body{grid-template-columns:1fr}
+  .postmark{width:160px;height:100px;top:80px;right:calc(var(--pad) + var(--frame))}
+  .sheet-grid{grid-template-columns:repeat(3,1fr)}
+  .postcards{grid-template-columns:1fr 1fr}
+  .pc:first-child{grid-column:span 2}
+  .find,.back-in{grid-template-columns:1fr}
+  .map{border-left:0;border-top:10px solid transparent;min-height:340px}
 }
-@media (max-width:620px){
-  body{font-size:17px}
-  .topbar{font-size:14px}
-  .nav{height:78px}
-  .mark{width:46px;height:46px}.mark svg{width:24px;height:24px}
-  .logo .en{font-size:18px}.logo .arn{font-size:16px}
-  .lang{display:none}
-  .hero h1{font-size:40px}
-  .hero .ctas .btn{width:100%}
-  .strip .wrap{grid-template-columns:1fr}
-  .strip .s{border-left:0!important;padding:20px 0!important;border-bottom:1px solid var(--line)}
-  .strip .s:last-child{border-bottom:0}
-  .deps,.docs,.values{grid-template-columns:1fr}
-  .map{min-height:340px}
-  form .row{grid-template-columns:1fr}
-  .f-top{grid-template-columns:1fr;gap:36px;padding:60px 0 40px}
-  .call span{display:none}.call{padding:16px}
+@media (max-width:640px){
+  :root{--frame:8px}
+  body{font-size:16px}
+  .envelope{min-height:0;padding-top:20px}
+  .sender{font-size:13px}.sender b{font-size:15px}.sender .mark{width:38px;height:38px}
+  .env-tools .callbtn{display:none}
+  .postmark{width:112px;height:66px;top:150px;right:calc(var(--pad) + var(--frame) - 14px)}
+  .to{padding-right:70px}
+  .to{margin-top:34px}
+  h1{font-size:clamp(42px,12.4vw,58px)}
+  .stamps{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1 * (var(--pad) + var(--frame)));padding:8px calc(var(--pad) + var(--frame)) 10px;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .stamps::-webkit-scrollbar{display:none}
+  .stamp-wrap{scroll-snap-align:start;flex:none}
+  .stamp{width:96px}
+  .slip{padding:20px 18px}
+  .slip h2{font-size:24px;max-width:9ch}
+  .slot{width:76px;height:90px;font-size:11px;letter-spacing:0}
+  .slot .stamp{width:70px}
+  .row2{grid-template-columns:1fr}
+  .send .btn{flex:1}
+  .letter{transform:none;padding:26px 20px}
+  .letter-grid{grid-template-columns:1fr}
+  .sheet-grid{grid-template-columns:repeat(2,1fr)}
+  .dept:last-child{grid-column:span 2}
+  .dept:last-child .stamp-in{aspect-ratio:auto;min-height:150px}
+  .dept-info{grid-template-columns:1fr}
+  .postcards{grid-template-columns:1fr}
+  .pc:first-child{grid-column:auto}
+  .pc,.pc:nth-child(n){transform:none;margin-top:0}
+  .docs{grid-template-columns:1fr}
+  .contact a,.contact div{grid-template-columns:1fr;gap:2px}
+  .mbar{display:grid;grid-template-columns:1fr 1.3fr;gap:8px;position:fixed;left:var(--frame);right:var(--frame);bottom:var(--frame);z-index:80;background:var(--paper);padding:8px 8px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -10px 24px -12px rgba(27,47,85,.4)}
+  .mbar .btn{min-height:48px;font-size:15px}
 }
 </style>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute">
-  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-cross" viewBox="0 0 24 24" fill="currentColor"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></symbol>
-  <symbol id="i-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M3 20v-4a4 4 0 0 1 8 0M13 16a4 4 0 0 1 8 0v4M9.5 20v-2a2.5 2.5 0 0 1 5 0v2"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
-  <symbol id="i-baby" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="11" r="7"/><circle cx="9.5" cy="10" r=".6" fill="currentColor"/><circle cx="14.5" cy="10" r=".6" fill="currentColor"/><path d="M9.5 14a3.5 3.5 0 0 0 5 0M12 4c1 0 1.5-1 1-2"/></symbol>
-  <symbol id="i-woman" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="5"/><path d="M12 13v9M8.5 18.5h7"/></symbol>
-  <symbol id="i-skin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></symbol>
-  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 3c2 0 3 1 5 1s3-1 5-1c3 0 4.5 2.5 4 6-.4 2.6-1.5 4-2 7-.4 2.5-1 5-2.5 5S14.6 18 12 18s-2 3-3.5 3S6.4 18.5 6 16c-.5-3-1.6-4.4-2-7-.5-3.5 1-6 3-6z"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 16.4v3a2 2 0 0 1-2.2 2 19.7 19.7 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.7 19.7 0 0 1 1.6 3.7 2 2 0 0 1 3.6 1.5h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L7.5 9.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6.5-8 12-8 12s-8-5.5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></symbol>
+  <!-- department marks: one stroke weight -->
+  <symbol id="d-women" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="17" r="10"/><path d="M24 27v15M17.5 35.5h13"/><path d="M19 15.5c1.5-3 4-4.5 7.5-4"/></symbol>
+  <symbol id="d-child" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="25" r="14"/><path d="M24 11c0-3 2-5 4.5-5"/><circle cx="19" cy="23" r="1.4" fill="currentColor"/><circle cx="29" cy="23" r="1.4" fill="currentColor"/><path d="M19 30c2.8 3 7.2 3 10 0"/></symbol>
+  <symbol id="d-skin" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c8 8.5 12 15 12 21a12 12 0 0 1-24 0c0-6 4-12.5 12-21z"/><path d="M18.5 28.5a6 6 0 0 0 5.5 5.5"/></symbol>
+  <symbol id="d-aes" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l3.6 11.4L39 21l-11.4 3.6L24 36l-3.6-11.4L9 21l11.4-3.6z"/><path d="M37 32l1.4 4.1L42 37.5l-3.6 1.4L37 43l-1.4-4.1L32 37.5l3.6-1.4z"/></symbol>
+  <symbol id="d-dental" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7c4 0 6 2 9 2s5-2 9-2c6 0 9 5 8 12-.8 5-3 8-4 14-.8 5-2 9-5 9s-3.5-7-8-7-5 7-8 7-4.2-4-5-9c-1-6-3.2-9-4-14-1-7 2-12 8-12z"/></symbol>
+  <symbol id="postmark" viewBox="0 0 220 130">
+    <g fill="none" stroke="currentColor">
+      <circle cx="152" cy="65" r="52" stroke-width="2.6"/>
+      <circle cx="152" cy="65" r="40" stroke-width="1.4"/>
+      <path d="M0 40c12-7 24 7 36 0s24 7 36 0 24 7 36 0M0 58c12-7 24 7 36 0s24 7 36 0 24 7 36 0M0 76c12-7 24 7 36 0s24 7 36 0 24 7 36 0M0 94c12-7 24 7 36 0s24 7 36 0 24 7 36 0" stroke-width="2.4"/>
+    </g>
+    <defs><path id="pm-arc" d="M106 65a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs>
+    <text fill="currentColor" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="10.5" letter-spacing="2.2"><textPath href="#pm-arc" startOffset="2%">JUMEIRAH · DUBAI · OPEN 9AM – 9PM ·</textPath></text>
+  </symbol>
 </svg>
 
-<div class="ribbon">Website concept prepared for Al Aliaa Polyclinic · Preview only — not live</div>
-<div class="topbar">
-  <div class="wrap">
-    <div class="g"><a href="tel:+97143493600"><svg><use href="#i-phone"/></svg>04 349 3600</a><span class="hide"><svg><use href="#i-pin"/></svg>Villa 327, Jumeirah Beach Road, Jumeira 2</span></div>
-    <div class="g"><span><svg><use href="#i-clock"/></svg>Open today until 9 PM</span></div>
-  </div>
-</div>
+<div class="frame" aria-hidden="true"></div>
+<div class="preview">Website preview prepared for Al Aliaa Polyclinic · not the live site yet · <a href="v1.html">see version 1</a></div>
 
-<header>
-  <div class="wrap nav">
-    <a href="#top" class="logo">
-      <span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5z"/></svg></span>
-      <span class="t"><span class="en">Al Aliaa Polyclinic</span><span class="arn">مجمع علياء الطبي</span></span>
-    </a>
-    <nav class="links">
-      <a href="#departments" data-t="n1">Departments</a>
-      <a href="#about" data-t="n2">About</a>
-      <a href="#doctors" data-t="n3">Doctors</a>
-      <a href="#visit" data-t="n4">Contact</a>
-    </nav>
-    <div class="navr">
-      <div class="lang"><button class="on" data-l="en">EN</button><button data-l="ar">عربي</button></div>
-      <a href="#book" class="btn solid" data-t="bk">Book Appointment</a>
-      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+<main>
+<!-- ================= ENVELOPE ================= -->
+<header class="envelope wrap" id="top">
+  <div class="env-top">
+    <div class="sender">
+      <span class="mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#1B2F55"/></svg></span>
+      <div>
+        <b>Al Aliaa Polyclinic</b>
+        <span class="ar" lang="ar">مجمع علياء الطبي</span>
+        Villa 327, Jumeirah Beach Road, Dubai
+      </div>
+    </div>
+    <div class="env-tools">
+      <a class="callbtn" href="tel:+97143493600"><svg aria-hidden="true"><use href="#i-phone"/></svg>04 349 3600</a>
+      <button class="lang" id="lang" lang="ar" aria-label="عرض الصفحة بالعربية">عربي</button>
+    </div>
+  </div>
+
+  <svg class="postmark hit" viewBox="0 0 220 130" aria-hidden="true"><use href="#postmark"/><text id="pm-date" x="152" y="70" text-anchor="middle" fill="currentColor" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="15" letter-spacing=".5"></text></svg>
+  <div class="env-body">
+    <div class="address">
+      
+      <p class="to"><span data-t="to">To the families of Jumeirah,</span><span class="ar-hand" lang="ar">إلى عائلات جميرا</span></p>
+      <h1 data-t="h1">Your family clinic, <span class="red">by the beach road.</span></h1>
+      <p class="h1-ar" lang="ar" dir="rtl">عيادة عائلتك، على شارع جميرا</p>
+      <p class="lede" data-t="lede">Women's health, children, skin, aesthetics and dental care at one villa, opposite Dubai Ladies Club. Pick a stamp to start your booking.</p>
+
+      <div class="stamps" role="group" aria-label="Choose a department">
+        <button class="stamp-wrap" data-dept="women" aria-pressed="false"><span class="stamp s-yellow" style="--rot:-3deg"><span class="stamp-in"><svg aria-hidden="true"><use href="#d-women"/></svg><span><span class="en">Women's health</span><span class="ar" lang="ar">صحة المرأة</span></span></span></span></button>
+        <button class="stamp-wrap" data-dept="child" aria-pressed="false"><span class="stamp s-green" style="--rot:2deg"><span class="stamp-in"><svg aria-hidden="true"><use href="#d-child"/></svg><span><span class="en">Children</span><span class="ar" lang="ar">الأطفال</span></span></span></span></button>
+        <button class="stamp-wrap" data-dept="skin" aria-pressed="false"><span class="stamp s-red" style="--rot:-1deg"><span class="stamp-in"><svg aria-hidden="true"><use href="#d-skin"/></svg><span><span class="en">Skin</span><span class="ar" lang="ar">الجلدية</span></span></span></span></button>
+        <button class="stamp-wrap" data-dept="aes" aria-pressed="false"><span class="stamp s-blue" style="--rot:3deg"><span class="stamp-in"><svg aria-hidden="true"><use href="#d-aes"/></svg><span><span class="en">Aesthetics</span><span class="ar" lang="ar">التجميل</span></span></span></span></button>
+        <button class="stamp-wrap" data-dept="dental" aria-pressed="false"><span class="stamp s-navy" style="--rot:-2deg"><span class="stamp-in"><svg aria-hidden="true"><use href="#d-dental"/></svg><span><span class="en">Dental</span><span class="ar" lang="ar">الأسنان</span></span></span></span></button>
+      </div>
+    </div>
+
+    <!-- Booking slip -->
+    <div class="slip" id="book">
+      <svg class="slip-cancel" aria-hidden="true" viewBox="0 0 220 130"><use href="#postmark"/><text x="152" y="70" text-anchor="middle" fill="currentColor" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="13">POSTED</text></svg>
+      <div class="slot" id="slot" aria-live="polite"><span id="slot-txt">Place a stamp here</span></div>
+      <div class="slip-form">
+        <h2 data-t="slipH">Request a visit</h2>
+        <p class="sub" data-t="slipS">Reception calls you back to confirm the time.</p>
+        <div class="field"><span data-t="fDay">Day</span><div class="chips" id="days" role="group" aria-label="Day"></div></div>
+        <div class="field"><span data-t="fTime">Time</span><div class="chips" id="times" role="group" aria-label="Time">
+          <button class="chip" aria-pressed="true" data-v="Earliest">Earliest</button>
+          <button class="chip" aria-pressed="false" data-v="Morning">Morning<small>9–1</small></button>
+          <button class="chip" aria-pressed="false" data-v="Evening">Evening<small>5–9</small></button>
+        </div></div>
+        <div class="field row2">
+          <label><span class="sr" style="display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:2px">Name</span><input class="inp" id="nm" autocomplete="name" placeholder="Your name"></label>
+          <label><span style="display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:2px">Mobile</span><input class="inp" id="mb" type="tel" inputmode="tel" autocomplete="tel" placeholder="05X XXX XXXX"></label>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+        <div class="send">
+          <button class="btn btn-red" id="post"><svg aria-hidden="true"><use href="#i-send"/></svg><span data-t="post">Send request</span></button>
+          <a class="btn btn-line" href="tel:+97143493600"><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-t="call">Call</span></a>
+        </div>
+        <p class="fine">Preview only: nothing is sent or stored.</p>
+      </div>
+      <div class="posted" aria-live="polite">
+        <h3>Request posted</h3>
+        <p>On the live site this reaches reception at once, and they call you to confirm.</p>
+        <p class="sum" id="sum"></p>
+        <button class="btn btn-line" id="again" style="margin-top:16px">Book another visit</button>
+      </div>
     </div>
   </div>
 </header>
 
-<div class="mnav" id="mnav">
-  <button class="x" id="close" aria-label="Close">×</button>
-  <a class="l" href="#departments">Departments</a>
-  <a class="l" href="#about">About</a>
-  <a class="l" href="#doctors">Doctors</a>
-  <a class="l" href="#visit">Contact</a>
-  <div class="lang" style="display:flex;width:max-content;margin:28px 0 18px"><button class="on" data-l="en">English</button><button data-l="ar">العربية</button></div>
-  <a class="btn solid" href="#book">Book Appointment</a>
-  <a class="btn" style="margin-top:10px" href="tel:+97143493600">Call 04 349 3600</a>
-</div>
-
-<main id="top">
-<section class="hero">
+<!-- ================= LETTER ================= -->
+<section class="letter-sec">
   <div class="wrap">
-    <div>
-      <div class="kicker rv" data-t="hk">Family clinic · Jumeirah Beach Road</div>
-      <div class="arb rv d1">مجمع علياء الطبي</div>
-      <h1 class="rv d1" data-t="h1">Caring for your family, <em>like our own.</em></h1>
-      <p class="lead rv d2" data-t="hp">Women's health, children's care, skin, aesthetics and dentistry — under one roof, with doctors who know you by name.</p>
-      <div class="ctas rv d3">
-        <a href="#book" class="btn solid" data-t="hb1"><svg><use href="#i-cal"/></svg>Book an Appointment</a>
-        <a href="tel:+97143493600" class="btn"><svg><use href="#i-phone"/></svg>04 349 3600</a>
-      </div>
-      <div class="chips rv d3"><span data-t="c1">Gynaecology</span><span data-t="c2">Paediatrics</span><span data-t="c3">Dermatology</span><span data-t="c4">Aesthetics</span><span data-t="c5">Dental</span></div>
-    </div>
-    <div class="panel pattern rv d2">
-      <span class="arch"></span>
-      <div class="open-now"><i></i><span data-t="on">OPEN TODAY · UNTIL 9 PM</span></div>
-      <h3 data-t="vh">Visit us today</h3>
-      <div class="sub" data-t="vs">Book online or call ahead</div>
-      <div class="prow"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Villa 327, Jumeirah Beach Road</b><span>Jumeira 2, Dubai</span></div></div>
-      <div class="prow"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><b data-t="hr">Open 9 AM – 9 PM</b><span data-t="hr2">Morning, afternoon &amp; evening clinics</span></div></div>
-      <div class="prow"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><b>04 349 3600</b><span data-t="ph">Call or book online in 1 minute</span></div></div>
-      <a class="btn terra" href="#book" data-t="pb">Book Your Visit</a>
-    </div>
-  </div>
-</section>
-
-<section class="strip">
-  <div class="wrap">
-    <div class="s rv"><svg><use href="#i-family"/></svg><div><b data-t="s1">Whole-family care</b><span data-t="s1b">Mothers, children &amp; adults</span></div></div>
-    <div class="s rv d1"><svg><use href="#i-woman"/></svg><div><b data-t="s2">Women doctors</b><span data-t="s2b">Comfortable, private care</span></div></div>
-    <div class="s rv d2"><svg><use href="#i-shield"/></svg><div><b data-t="s3">Clean &amp; hygienic</b><span data-t="s3b">Praised by our patients</span></div></div>
-    <div class="s rv d3"><svg><use href="#i-heart"/></svg><div><b data-t="s4">Personal attention</b><span data-t="s4b">Doctors who take time</span></div></div>
-  </div>
-</section>
-
-<section id="departments">
-  <div class="wrap">
-    <div class="head">
-      <div class="kicker rv" data-t="dk">Our departments</div>
-      <h2 class="rv d1" data-t="dh">Everything your family needs, in one place.</h2>
-      <p class="lead rv d2" data-t="dp">No running between clinics. From pregnancy check-ups to your child's first ear piercing to a brighter smile — we're here.</p>
-    </div>
-    <div class="deps">
-      <div class="dep rv"><div class="ic"><svg><use href="#i-woman"/></svg></div><h3>Gynaecology &amp; Obstetrics</h3><div class="arn">أمراض النساء والتوليد</div><p>Care for women at every stage, in a private, comfortable setting.</p><ul><li>Gynaecology check-ups</li><li>Pregnancy care &amp; follow-up</li><li>Women's wellness</li></ul><a href="#book" data-dep="Gynaecology">Book →</a></div>
-      <div class="dep rv d1"><div class="ic"><svg><use href="#i-baby"/></svg></div><h3>Paediatrics</h3><div class="arn">طب الأطفال</div><p>Gentle, patient care for babies and children.</p><ul><li>Check-ups &amp; growth</li><li>Vaccinations</li><li>Everyday illness · ear piercing</li></ul><a href="#book" data-dep="Paediatrics">Book →</a></div>
-      <div class="dep rv d2"><div class="ic"><svg><use href="#i-skin"/></svg></div><h3>Dermatology</h3><div class="arn">الأمراض الجلدية</div><p>Skin, hair and nail care for the whole family.</p><ul><li>Skin conditions</li><li>Hair &amp; scalp concerns</li><li>Children's skin</li></ul><a href="#book" data-dep="Dermatology">Book →</a></div>
-      <div class="dep rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3>Aesthetics</h3><div class="arn">التجميل</div><p>Natural-looking results, planned with your doctor.</p><ul><li>Consultation first</li><li>Skin rejuvenation</li><li>Tailored treatment plans</li></ul><a href="#book" data-dep="Aesthetics">Book →</a></div>
-      <div class="dep rv d1"><div class="ic"><svg><use href="#i-tooth"/></svg></div><h3>Dental</h3><div class="arn">طب الأسنان</div><p>Healthy smiles for adults and children.</p><ul><li>Check-ups &amp; cleaning</li><li>Children's dentistry</li><li>Everyday dental care</li></ul><a href="#book" data-dep="Dental">Book →</a></div>
-      <div class="dep cta rv d2"><div><h3>Not sure which doctor you need?</h3><p>Call us and our team will guide you to the right specialist.</p></div><a href="tel:+97143493600" class="btn white" style="margin-top:24px;border-bottom:2px solid #fff">Call 04 349 3600</a></div>
-    </div>
-  </div>
-</section>
-
-
-<section class="mc">
-  <div class="g">
-    <div class="art pattern">
-      <span class="rings"></span>
-      <div class="big rv">
-        <div><svg><use href="#i-woman"/></svg><b>Pregnancy</b><span>Care &amp; follow-up</span></div>
-        <div><svg><use href="#i-baby"/></svg><b>Newborns</b><span>Check-ups</span></div>
-        <div><svg><use href="#i-shield"/></svg><b>Vaccines</b><span>For little ones</span></div>
-        <div><svg><use href="#i-heart"/></svg><b>Mums</b><span>Women's wellness</span></div>
-      </div>
-    </div>
-    <div class="txt">
-      <div class="kicker rv">Mothers &amp; children</div>
-      <h2 class="rv d1">From pregnancy to the playground.</h2>
-      <p class="lead rv d2">Gynaecology and paediatrics under one roof means mum and child can be seen in the same visit, by doctors who already know the family.</p>
-      <ul class="ticks rv d2">
-        <li>Women's health and pregnancy follow-up</li>
-        <li>Children's check-ups and vaccinations</li>
-        <li>Gentle ear piercing for little ones</li>
-        <li>One clinic, one file, one family</li>
-      </ul>
-      <div class="rv d3" style="display:flex;gap:12px;flex-wrap:wrap"><a href="#book" class="btn solid" data-dep="Gynaecology">Book for mum</a><a href="#book" class="btn" data-dep="Paediatrics">Book for child</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="about" id="about">
-  <div class="wrap">
-    <div>
-      <div class="kicker rv" data-t="ak">About Al Aliaa</div>
-      <h2 class="rv d1" data-t="ah">A neighbourhood clinic families trust.</h2>
-      <p class="lead rv d2" data-t="ap">For years, families in Jumeirah have come to Al Aliaa for honest advice and kind, careful treatment. We're a family clinic — personal, unhurried and always welcoming.</p>
-      <div class="values">
-        <div class="rv"><b>Kind doctors</b><span>Time to listen, explain and reassure.</span></div>
-        <div class="rv d1"><b>Spotless clinic</b><span>Hygiene our patients notice.</span></div>
-        <div class="rv d2"><b>Friendly team</b><span>Greeted warmly from the door.</span></div>
-        <div class="rv d3"><b>Close to home</b><span>On Jumeirah Beach Road.</span></div>
-      </div>
-    </div>
-    <div>
-      <div class="quote pattern rv d1">
-        <div class="kicker" style="color:var(--gold)">At a glance</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px">
-          <div><div style="font:500 52px/1 var(--serif)">5</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Departments under one roof</div></div>
-          <div><div style="font:500 52px/1 var(--serif)">12h</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Open 9 AM – 9 PM</div></div>
-          <div><div style="font:500 30px/1.2 var(--serif)">Mum &amp; child</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">Gynaecology + paediatrics</div></div>
-          <div><div style="font:500 30px/1.2 var(--serif)">Jumeirah</div><div style="color:#CFE0D9;font-size:15px;margin-top:6px">On Jumeirah Beach Road</div></div>
+    <article class="letter" aria-label="A letter from the clinic">
+      <div class="letter-grid">
+        <div>
+          <p class="dear">Dear neighbours,</p>
+          <p>Al Aliaa is a family polyclinic on Jumeirah Beach Road, in Villa 327 opposite Dubai Ladies Club. Under one roof we look after women's health and pregnancy, children, skin, aesthetics and teeth, so a mother and her children can often be seen in the same visit.</p>
+          <p>We're open from 9 in the morning until 9 at night. Call us, or send a request from this page and our reception will call you back to confirm.</p>
+          <p class="sign">With care, Al Aliaa Polyclinic</p>
         </div>
-        <a href="#book" class="btn terra" style="margin-top:34px;width:100%">Book an Appointment</a>
+        <div class="ar-col" lang="ar">
+          <p class="dear">جيراننا الأعزاء،</p>
+          <p>مجمع علياء الطبي عيادة عائلية على شارع شاطئ جميرا، في الفيلا ٣٢٧ مقابل نادي دبي للسيدات. نعتني تحت سقف واحد بصحة المرأة والحمل، والأطفال، والجلدية، والتجميل، والأسنان، لتتمكن الأم وأطفالها غالباً من الزيارة في الموعد نفسه.</p>
+          <p>نستقبلكم من التاسعة صباحاً حتى التاسعة مساءً. اتصلوا بنا، أو أرسلوا طلب موعد من هذه الصفحة وسيتصل بكم فريق الاستقبال للتأكيد.</p>
+          <p class="sign">مع خالص الرعاية، مجمع علياء الطبي</p>
+        </div>
       </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= STAMP SHEET ================= -->
+<section class="sheet-sec" id="care">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 class="big" data-t="careH">Five departments, one villa.</h2><p class="ar" lang="ar">خمسة أقسام في فيلا واحدة</p></div>
+      <p data-t="careP">Tap a stamp to see what each department covers.</p>
+    </div>
+    <div class="sheet">
+      <div class="selvage"><span>Sheet of five · Al Aliaa Polyclinic</span><span lang="ar" class="ar" style="letter-spacing:0">مجمع علياء الطبي</span></div>
+      <div class="sheet-grid">
+        <button class="dept" data-dept="women" aria-expanded="false" aria-controls="dinfo"><span class="stamp s-yellow"><span class="stamp-in"><span class="mini">Gynaecology</span><svg aria-hidden="true"><use href="#d-women"/></svg><span><span class="en">Women's health</span><span class="ar" lang="ar">النساء والتوليد</span></span></span></span></button>
+        <button class="dept" data-dept="child" aria-expanded="false" aria-controls="dinfo"><span class="stamp s-green"><span class="stamp-in"><span class="mini">Paediatrics</span><svg aria-hidden="true"><use href="#d-child"/></svg><span><span class="en">Children</span><span class="ar" lang="ar">طب الأطفال</span></span></span></span></button>
+        <button class="dept" data-dept="skin" aria-expanded="false" aria-controls="dinfo"><span class="stamp s-red"><span class="stamp-in"><span class="mini">Dermatology</span><svg aria-hidden="true"><use href="#d-skin"/></svg><span><span class="en">Skin</span><span class="ar" lang="ar">الأمراض الجلدية</span></span></span></span></button>
+        <button class="dept" data-dept="aes" aria-expanded="false" aria-controls="dinfo"><span class="stamp s-blue"><span class="stamp-in"><span class="mini">Aesthetics</span><svg aria-hidden="true"><use href="#d-aes"/></svg><span><span class="en">Aesthetics</span><span class="ar" lang="ar">التجميل</span></span></span></span></button>
+        <button class="dept" data-dept="dental" aria-expanded="false" aria-controls="dinfo"><span class="stamp s-navy"><span class="stamp-in"><span class="mini">Dentistry</span><svg aria-hidden="true"><use href="#d-dental"/></svg><span><span class="en">Dental</span><span class="ar" lang="ar">طب الأسنان</span></span></span></span></button>
+      </div>
+      <div class="dept-info" id="dinfo" aria-live="polite"><div><h3 id="di-h"></h3><p id="di-p"></p></div><a class="btn btn-red" href="#book" id="di-book">Book this</a></div>
     </div>
   </div>
 </section>
 
-
-<section class="journey">
+<!-- ================= POSTCARDS ================= -->
+<section class="cards-sec">
   <div class="wrap">
-    <div class="head"><div class="kicker rv">Your visit</div><h2 class="rv d1">Simple from start to finish.</h2><p class="lead rv d2">No confusion, no long waits on the phone. Here's what to expect.</p></div>
-    <div class="steps">
-      <div class="st rv"><div class="n">1</div><h3>Book</h3><p>Online in a minute, or call 04 349 3600.</p></div>
-      <div class="st rv d1"><div class="n">2</div><h3>Confirm</h3><p>Our reception confirms your time by phone.</p></div>
-      <div class="st rv d2"><div class="n">3</div><h3>Visit</h3><p>A warm welcome at Villa 327, Jumeirah Beach Road.</p></div>
-      <div class="st rv d3"><div class="n">4</div><h3>Follow-up</h3><p>We stay in touch about results and next steps.</p></div>
+    <div class="sec-head">
+      <div><h2 class="big" data-t="revH">Postcards from our patients.</h2><p class="ar" lang="ar">رسائل من مرضانا</p></div>
+      <p style="color:#B8C7DA">Real words from Google reviews of the clinic.</p>
+    </div>
+    <div class="postcards">
+      <figure class="pc">
+        <blockquote class="msg">“Dr. Alia Almansoori saved my life!”</blockquote>
+        <span class="rule" aria-hidden="true"></span>
+        <figcaption class="addr"><span class="mini-stamp" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>From: Aina T.</span><span>Google review</span></span></figcaption>
+      </figure>
+      <figure class="pc">
+        <blockquote class="msg">“Your professionalism and kindness truly make a difference.”</blockquote>
+        <span class="rule" aria-hidden="true"></span>
+        <figcaption class="addr"><span class="mini-stamp g" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>To: Dr. Alia</span><span>Google review</span></span></figcaption>
+      </figure>
+      <figure class="pc">
+        <blockquote class="msg">“Hygienic, with very friendly staff that greet you when you enter.”</blockquote>
+        <span class="rule" aria-hidden="true"></span>
+        <figcaption class="addr"><span class="mini-stamp r" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>From: a Local Guide</span><span>Google review</span></span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section id="doctors">
+<!-- ================= DOCTORS ================= -->
+<section class="docs-sec" id="doctors">
   <div class="wrap">
-    <div class="head">
-      <div class="kicker rv" data-t="tk">Our doctors</div>
-      <h2 class="rv d1" data-t="th">Meet the people who care for you.</h2>
+    <div class="sec-head">
+      <div><h2 class="big" data-t="docH">The names on our letters.</h2><p class="ar" lang="ar">أطباؤنا</p></div>
     </div>
     <div class="docs">
-      <div class="doc rv"><div class="mono pattern">AA</div><h3>Dr. Alia Almansoori</h3><p>Al Aliaa Polyclinic</p><span class="tag">Specialty &amp; photo to be added</span></div>
-      <div class="doc rv d1"><div class="mono pattern">MA</div><h3>Dr. Marya Al Mansoori</h3><p>Al Aliaa Polyclinic</p><span class="tag">Specialty &amp; photo to be added</span></div>
-      <div class="doc rv d2"><div class="mono" style="background:var(--terra)">+</div><h3>Our specialist team</h3><p>Gynaecology · Paediatrics · Dermatology · Dental</p><span class="tag">Full profiles in final site</span></div>
+      <div class="doc"><span class="seal" aria-hidden="true">AA</span><div><h3>Dr. Alia Almansoori</h3><p>Al Aliaa Polyclinic</p></div></div>
+      <div class="doc"><span class="seal" aria-hidden="true">MA</span><div><h3>Dr. Marya Al Mansoori</h3><p>Al Aliaa Polyclinic</p></div></div>
     </div>
-    <p class="note">Concept note: each doctor gets a photo, qualifications, languages and DHA licence on the final website.</p>
+    <p class="note">For the owner: each doctor's photo, specialty, languages and DHA licence number go here on the live site.</p>
   </div>
 </section>
 
-
-<section class="reviews">
+<!-- ================= FIND US ================= -->
+<section class="find-sec" id="visit">
   <div class="wrap">
-    <div class="head"><div class="kicker rv">Patient stories</div><h2 class="rv d1">Words from our families.</h2></div>
-    <div class="rgrid">
-      <div class="rc feat rv"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“Dr. Alia Almansoori saved my life!”</p></div><div class="who"><span class="av">AT</span><div><b>Aina T.</b>Google review</div></div></div>
-      <div class="rc rv d1"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“Your professionalism and kindness truly make a difference.”</p></div><div class="who"><span class="av">A</span><div><b>Patient of Dr. Alia</b>Google review</div></div></div>
-      <div class="rc rv d2"><div><span class="stars">★★★★★</span><p style="margin-top:12px">“High quality clinic… hygienic and has very friendly staff.”</p></div><div class="who"><span class="av">U</span><div><b>Local Guide</b>Google review</div></div></div>
-    </div>
-    <p class="rnote rv"><a href="https://www.google.com/maps/search/?api=1&query=Al+Aliaa+Polyclinic+Jumeirah+Dubai" target="_blank" rel="noopener">Read all reviews on Google →</a></p>
-  </div>
-</section>
-
-<section class="faq">
-  <div class="wrap">
-    <div><div class="kicker rv">Questions</div><h2 class="rv d1">Good to know before you visit.</h2><p class="lead rv d2">Can't find your answer? Our reception team is happy to help.</p><a href="tel:+97143493600" class="btn solid rv d3" style="margin-top:26px">Call 04 349 3600</a></div>
-    <div class="rv d1">
-      <details class="q" open><summary>How do I book an appointment?</summary><p>Use the booking form on this page or call 04 349 3600. Reception will confirm your time by phone.</p></details>
-      <details class="q"><summary>Can my child and I be seen on the same day?</summary><p>Yes, with gynaecology and paediatrics in one clinic we can often arrange visits for mother and child together. Mention it when booking.</p></details>
-      <details class="q"><summary>Do you accept my insurance?</summary><p>Please call reception with your insurance card details and we'll check your coverage before your visit.</p></details>
-      <details class="q"><summary>What are your opening hours?</summary><p>We're open 9:00 AM – 9:00 PM. Please call to confirm timings on public holidays.</p></details>
-      <details class="q"><summary>Where exactly are you?</summary><p>Villa 327, Jumeirah Beach Road, Jumeira 2, Dubai. Tap "Get Directions" below to open Google Maps.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="band2" style="padding-bottom:clamp(70px,8vw,110px)">
-  <div class="wrap"><div class="in pattern rv">
-    <div><h2>Your family's health, close to home.</h2><div class="arb">صحة عائلتك، بالقرب منك</div></div>
-    <div class="b"><a href="#book" class="btn terra">Book an Appointment</a><a href="tel:+97143493600" class="btn white">Call 04 349 3600</a></div>
-  </div></div>
-</section>
-
-<section class="visit" id="visit">
-  <div class="wrap">
-    <div class="g rv">
-      <div class="info">
-        <div class="kicker">Find us</div>
-        <h2>Visit the clinic</h2>
-        <div class="rowi"><svg><use href="#i-pin"/></svg><div><b>Address</b><span>Villa 327, Jumeirah Beach Road<br>Jumeira 2, Dubai · <span class="ar-t">شارع شاطئ جميرا</span></span></div></div>
-        <div class="rowi"><svg><use href="#i-phone"/></svg><div><b>Phone</b><a href="tel:+97143493600">04 349 3600</a></div></div>
-        <div class="rowi"><svg><use href="#i-clock"/></svg><div style="flex:1"><b>Opening hours</b>
-          <table class="hours"><tr><td>Daily</td><td>9:00 AM – 9:00 PM</td></tr></table></div></div>
-        <a class="btn solid" style="margin-top:26px" href="https://www.google.com/maps/search/?api=1&query=Al+Aliaa+Polyclinic+Jumeirah+Dubai" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Get Directions</a>
+    <div class="find">
+      <div class="find-info">
+        <h2 class="big" data-t="findH">How to find us.</h2>
+        <ul class="landmarks">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Villa 327, Jumeirah Beach Road</b><span class="ar" lang="ar">فيلا ٣٢٧، شارع شاطئ جميرا</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Opposite Dubai Ladies Club</b><span class="ar" lang="ar">مقابل نادي دبي للسيدات</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Near Four Seasons Hotel</b><span class="ar" lang="ar">بالقرب من فندق فورسيزونز</span></div></li>
+        </ul>
+        <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&query=Al+Aliaa+Polyclinic+Jumeirah+Beach+Road+Dubai" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
       </div>
-      <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=Al+Aliaa+Polyclinic,+Jumeirah+Beach+Road,+Dubai&output=embed"></iframe></div>
+      <div class="map"><iframe title="Map to Al Aliaa Polyclinic" loading="lazy" src="https://www.google.com/maps?q=Al+Aliaa+Polyclinic,+Jumeirah+Beach+Road,+Dubai&output=embed"></iframe></div>
     </div>
   </div>
 </section>
 
-<section class="book pattern" id="book">
-  <div class="wrap">
-    <div>
-      <div class="kicker rv">Appointments</div>
-      <h2 class="rv d1">Book your visit in under a minute.</h2>
-      <div class="arb rv d1">احجز موعدك الآن</div>
-      <p class="lead rv d2">Choose a department and a time that suits you — our reception will confirm by phone.</p>
-      <a class="btn white rv d3" style="margin-top:30px" href="tel:+97143493600"><svg><use href="#i-phone"/></svg>Prefer to call? 04 349 3600</a>
-    </div>
-    <form id="f" class="rv d2" novalidate>
-      <div id="fb" style="display:grid;gap:18px">
-        <h3>Request an appointment</h3>
-        <div class="row"><label>Full name<input type="text" placeholder="Your name"></label><label>Mobile<input type="tel" placeholder="05X XXX XXXX"></label></div>
-        <label>Department<select id="dep"><option>Gynaecology</option><option>Paediatrics</option><option>Dermatology</option><option>Aesthetics</option><option>Dental</option><option>Not sure</option></select></label>
-        <div class="row"><label>Preferred date<input type="date"></label><label>Time<select><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></div>
-        <button class="btn terra" type="submit">Request Appointment</button>
-        <small>Preview only — no details are sent.</small>
-      </div>
-      <div class="done" id="done"><div class="ok">✓</div><h3>Request received</h3><p style="color:var(--ink-2)">On the live website, reception gets this instantly and confirms by phone or WhatsApp.</p><button type="button" class="btn" id="back" style="margin-top:22px">Back</button></div>
-    </form>
+<!-- ================= P.S. ================= -->
+<section class="ps-sec">
+  <div class="wrap ps">
+    <p class="ps-title">P.S.</p>
+    <details class="q" open><summary>How do I book?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Pick a stamp at the top of this page, choose a day and send the request, or call 04 349 3600. Reception calls you back to confirm.</p></details>
+    <details class="q"><summary>Can my child and I come together?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Women's health and children's care are in the same clinic. Mention it when you book and reception will try to arrange both visits together.</p></details>
+    <details class="q"><summary>Do you accept my insurance?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Please call reception with your insurance card details and they'll check your cover before you come in.</p></details>
+    <details class="q"><summary>When are you open?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>9:00 AM to 9:00 PM. On public holidays, please call first.</p></details>
   </div>
 </section>
-</main>
 
-<footer>
+<!-- ================= BACK OF ENVELOPE ================= -->
+<footer class="back">
+  <div class="flap" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="f-top">
+    <div class="back-in">
       <div>
-        <a href="#top" class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5z"/></svg></span><span class="t"><span class="en">Al Aliaa Polyclinic</span><span class="arn">مجمع علياء الطبي</span></span></a>
-        <p style="margin-top:22px;max-width:34ch">A family clinic on Jumeirah Beach Road — women's health, children, skin, aesthetics and dental care.</p>
-        <div class="soc"><a href="https://instagram.com/alaliaapolyclinic" target="_blank" rel="noopener">IG</a><a href="tel:+97143493600" aria-label="Call">☎</a></div>
+        <h2 class="big" data-t="backH">Write back, or just call.</h2>
+        <p class="ar-h" lang="ar">راسلونا أو اتصلوا بنا</p>
+        <a class="btn btn-red" href="#book"><svg aria-hidden="true"><use href="#i-send"/></svg>Request a visit</a>
       </div>
-      <div><h4>Departments</h4><a href="#departments">Gynaecology</a><a href="#departments">Paediatrics</a><a href="#departments">Dermatology</a><a href="#departments">Aesthetics</a><a href="#departments">Dental</a></div>
-      <div><h4>Clinic</h4><a href="#about">About Us</a><a href="#doctors">Our Doctors</a><a href="#book">Appointments</a><a href="#visit">Contact</a></div>
-      <div><h4>Contact</h4><p>Villa 327, Jumeirah Beach Road<br>Jumeira 2, Dubai, UAE</p><a href="tel:+97143493600" style="margin-top:10px">04 349 3600</a><p style="margin-top:8px">Open 9 AM – 9 PM</p></div>
+      <div class="contact">
+        <a href="tel:+97143493600"><span>Clinic</span><b>04 349 3600</b></a>
+        <a href="tel:+971505505619"><span>Mobile</span><b>050 550 5619</b></a>
+        <a href="mailto:alaliaapolyclinic@gmail.com"><span>Email</span><b>alaliaapolyclinic@gmail.com</b></a>
+        <div><span>Address</span><b style="font-weight:600">Villa 327, Jumeirah Beach Road<br>PO Box 73933, Dubai</b></div>
+      </div>
     </div>
-    <div class="f-bot"><span>© 2026 Al Aliaa Polyclinic · مجمع علياء الطبي</span><span>Website concept — preview only</span></div>
+    <div class="foot"><span>© 2026 Al Aliaa Polyclinic · مجمع علياء الطبي</span><span>Website preview, not yet live</span></div>
   </div>
 </footer>
+</main>
 
-<a class="call" href="tel:+97143493600"><svg><use href="#i-phone"/></svg><span>Call clinic</span></a>
+<nav class="mbar" aria-label="Quick actions">
+  <a class="btn btn-line" href="tel:+97143493600"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-red" href="#book"><svg aria-hidden="true"><use href="#i-send"/></svg>Book a visit</a>
+</nav>
 
 <script>
-var m=document.getElementById('mnav');
-document.getElementById('burger').onclick=function(){m.classList.add('open')};
-document.getElementById('close').onclick=function(){m.classList.remove('open')};
-m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-document.querySelectorAll('[data-dep]').forEach(function(a){a.addEventListener('click',function(){
-  var v=a.getAttribute('data-dep'),s=document.getElementById('dep');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i;})});
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fb').style.display='none';document.getElementById('done').style.display='block'});
-document.getElementById('back').onclick=function(){document.getElementById('fb').style.display='grid';document.getElementById('done').style.display='none'};
-var AR={n1:"الأقسام",n2:"من نحن",n3:"الأطباء",n4:"اتصل بنا",bk:"احجز موعداً",hk:"عيادة عائلية · شارع جميرا",h1:"نرعى عائلتك <em>كأنها عائلتنا.</em>",hp:"صحة المرأة، رعاية الأطفال، الجلدية، التجميل وطب الأسنان — تحت سقف واحد، مع أطباء يعرفونك بالاسم.",hb1:"احجز موعداً",c1:"النساء والتوليد",c2:"الأطفال",c3:"الجلدية",c4:"التجميل",c5:"الأسنان",on:"مفتوح اليوم · حتى ٩ مساءً",vh:"زورونا اليوم",vs:"احجز أونلاين أو اتصل بنا",hr:"من ٩ صباحاً إلى ٩ مساءً",hr2:"عيادات صباحية ومسائية",ph:"اتصل أو احجز أونلاين خلال دقيقة",pb:"احجز زيارتك",s1:"رعاية لكل العائلة",s1b:"الأمهات والأطفال والكبار",s2:"طبيبات",s2b:"رعاية مريحة وخاصة",s3:"نظافة وتعقيم",s3b:"بشهادة مرضانا",s4:"اهتمام شخصي",s4b:"أطباء يمنحونك الوقت",dk:"أقسامنا",dh:"كل ما تحتاجه عائلتك في مكان واحد.",dp:"لا داعي للتنقل بين العيادات — من متابعة الحمل إلى ثقب أذن طفلك إلى ابتسامة أجمل.",ak:"عن مجمع علياء",ah:"عيادة الحي التي تثق بها العائلات.",ap:"عيادة عائلية في جميرا — رعاية شخصية، بلا استعجال، وترحيب دائم.",tk:"أطباؤنا",th:"تعرّف على من يعتنون بك."};
-var EN={};document.querySelectorAll('[data-t]').forEach(function(el){EN[el.getAttribute('data-t')]=el.innerHTML});
-document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
-  var l=b.getAttribute('data-l');document.body.classList.toggle('ar',l==='ar');document.documentElement.lang=l;
-  document.querySelectorAll('.lang button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-l')===l)});
-  document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');
-    if(l==='ar'&&AR[k]){var ic=el.querySelector('svg');el.innerHTML=(ic?ic.outerHTML:'')+AR[k]}else el.innerHTML=EN[k]});
-})});
+(function(){
+  var DEPTS={
+    women:{en:"Women's health",ar:"صحة المرأة",cls:"s-yellow",icon:"d-women",info:"Gynaecology check-ups, pregnancy care and follow-up, in a private and comfortable setting."},
+    child:{en:"Children",ar:"الأطفال",cls:"s-green",icon:"d-child",info:"Check-ups, vaccinations, everyday illness and gentle ear piercing for babies and children."},
+    skin:{en:"Skin",ar:"الجلدية",cls:"s-red",icon:"d-skin",info:"Skin, hair and nail concerns for adults and children."},
+    aes:{en:"Aesthetics",ar:"التجميل",cls:"s-blue",icon:"d-aes",info:"Aesthetic treatments planned with your doctor after a consultation."},
+    dental:{en:"Dental",ar:"الأسنان",cls:"s-navy",icon:"d-dental",info:"Check-ups, cleaning and everyday dental care for the whole family."}
+  };
+  var state={dept:null,day:null,time:"Earliest"};
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Dubai"}));
+  var mon=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+  document.getElementById("pm-date").textContent=now.getDate()+" "+mon[now.getMonth()]+" "+now.getFullYear();
+
+  // days
+  var days=document.getElementById("days"),wk=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  for(var i=0;i<4;i++){var d=new Date(now);d.setDate(d.getDate()+i);
+    var label=i===0?"Today":i===1?"Tomorrow":wk[d.getDay()];
+    var b=document.createElement("button");b.className="chip";b.dataset.v=label+" "+d.getDate()+" "+mon[d.getMonth()].charAt(0)+mon[d.getMonth()].slice(1).toLowerCase();
+    b.setAttribute("aria-pressed",i===0?"true":"false");b.innerHTML=label+(i>1?"<small>"+d.getDate()+"</small>":"");
+    days.appendChild(b);if(i===0)state.day=b.dataset.v}
+  function group(el,key){el.addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;
+    el.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");state[key]=b.dataset.v})}
+  group(days,"day");group(document.getElementById("times"),"time");
+
+  // stamp → slip
+  var slot=document.getElementById("slot");
+  function stampHTML(k){var x=DEPTS[k];return '<span class="stamp '+x.cls+' drop"><span class="stamp-in"><svg aria-hidden="true"><use href="#'+x.icon+'"/></svg><span><span class="en">'+x.en+'</span><span class="ar" lang="ar">'+x.ar+'</span></span></span></span>'}
+  function choose(k,scroll){
+    state.dept=k;slot.innerHTML=stampHTML(k)+'<span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">'+DEPTS[k].en+' selected</span>';
+    document.querySelectorAll(".stamps .stamp-wrap").forEach(function(s){s.setAttribute("aria-pressed",s.dataset.dept===k?"true":"false")});
+    document.getElementById("err").textContent="";
+    if(scroll&&window.innerWidth<1021)document.getElementById("book").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  document.querySelectorAll(".stamps .stamp-wrap").forEach(function(s){s.addEventListener("click",function(){choose(s.dataset.dept,true)})});
+
+  // sheet details
+  var info=document.getElementById("dinfo");
+  document.querySelectorAll(".dept").forEach(function(btn){btn.addEventListener("click",function(){
+    var k=btn.dataset.dept,open=btn.getAttribute("aria-expanded")==="true";
+    document.querySelectorAll(".dept").forEach(function(o){o.setAttribute("aria-expanded","false")});
+    if(open){info.classList.remove("on");return}
+    btn.setAttribute("aria-expanded","true");
+    document.getElementById("di-h").textContent=DEPTS[k].en+"  ·  "+DEPTS[k].ar;
+    document.getElementById("di-p").textContent=DEPTS[k].info;
+    document.getElementById("di-book").dataset.dept=k;info.classList.add("on");
+  })});
+  document.getElementById("di-book").addEventListener("click",function(){choose(this.dataset.dept,false)});
+
+  // post
+  var slip=document.getElementById("book");
+  document.getElementById("post").addEventListener("click",function(){
+    var err=document.getElementById("err"),mb=document.getElementById("mb"),nm=document.getElementById("nm");
+    mb.removeAttribute("aria-invalid");
+    if(!state.dept){err.textContent="Choose a department stamp first.";document.querySelector(".stamps .stamp-wrap").focus();return}
+    var digits=mb.value.replace(/\D/g,"");
+    if(digits.length<9){err.textContent="Add a mobile number so reception can call you back.";mb.setAttribute("aria-invalid","true");mb.focus();return}
+    err.textContent="";
+    var first=(nm.value.trim().split(" ")[0]||"");
+    document.getElementById("sum").textContent=(first?first+": ":"")+DEPTS[state.dept].en+", "+state.day+", "+state.time.toLowerCase();
+    slip.classList.add("sent");
+  });
+  document.getElementById("again").addEventListener("click",function(){slip.classList.remove("sent");slot.innerHTML='<span id="slot-txt">Place a stamp here</span>';state.dept=null;
+    document.querySelectorAll(".stamps .stamp-wrap").forEach(function(s){s.setAttribute("aria-pressed","false")})});
+
+  // language
+  var AR={to:"إلى عائلات جميرا،",h1:'عيادة عائلتك، <span class="red">على شارع الشاطئ.</span>',lede:"صحة المرأة والأطفال والجلدية والتجميل والأسنان في فيلا واحدة مقابل نادي دبي للسيدات. اختر طابعاً لتبدأ حجزك.",slipH:"اطلب موعداً",slipS:"يتصل بك الاستقبال لتأكيد الموعد.",fDay:"اليوم",fTime:"الوقت",post:"أرسل الطلب",call:"اتصل",careH:"خمسة أقسام في فيلا واحدة.",careP:"اضغط على أي طابع لمعرفة ما يقدمه القسم.",revH:"رسائل من مرضانا.",docH:"أطباؤنا.",findH:"كيف تصل إلينا.",backH:"راسلونا أو اتصلوا بنا."};
+  var EN={};document.querySelectorAll("[data-t]").forEach(function(el){EN[el.dataset.t]=el.innerHTML});
+  var rtl=false,lb=document.getElementById("lang");
+  lb.addEventListener("click",function(){rtl=!rtl;document.body.classList.toggle("rtl",rtl);document.documentElement.lang=rtl?"ar":"en";
+    lb.textContent=rtl?"English":"عربي";lb.setAttribute("lang",rtl?"en":"ar");lb.setAttribute("aria-label",rtl?"Show the page in English":"عرض الصفحة بالعربية");
+    document.querySelectorAll("[data-t]").forEach(function(el){var k=el.dataset.t;el.innerHTML=rtl&&AR[k]?AR[k]:EN[k]})});
+})();
 </script>
 </body>
 </html>
