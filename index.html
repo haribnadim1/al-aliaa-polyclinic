@@ -136,10 +136,10 @@ h1 .red{color:var(--red)}
 .btn-line:hover{background:var(--navy);color:var(--sheet)}
 .fine{font-size:12px;color:var(--ink-2);margin-top:10px}
 .posted{display:none;padding:6px 0 2px}
-.posted h3{font-weight:800;font-stretch:75%;font-size:30px;line-height:1;text-transform:uppercase}
+.posted h3{max-width:9ch;font-weight:800;font-stretch:75%;font-size:30px;line-height:1;text-transform:uppercase}
 .posted p{color:var(--ink-2);margin-top:8px;font-size:15px;max-width:34ch}
 .posted .sum{font:600 22px/1.3 var(--hand);color:var(--blue);margin-top:10px}
-.slip-cancel{position:absolute;left:30%;top:34%;width:240px;height:140px;color:var(--cancel);opacity:0;pointer-events:none;mix-blend-mode:multiply}
+.slip-cancel{position:absolute;right:-24px;top:-46px;width:190px;height:112px;z-index:3;color:var(--cancel);opacity:0;pointer-events:none;mix-blend-mode:multiply}
 .slip.sent .slip-cancel{animation:cancel .65s var(--ease) both}
 .slip.sent .slip-form{display:none}.slip.sent .posted{display:block}
 
@@ -293,7 +293,7 @@ body.rtl .ar-hand,body.rtl .h1-ar{display:none}
   .slot{width:76px;height:90px;font-size:11px;letter-spacing:0}
   .slot .stamp{width:70px}
   .row2{grid-template-columns:1fr}
-  .send .btn{flex:1}
+  .send .btn{flex:1 1 100%}
   .letter{transform:none;padding:26px 20px}
   .letter-grid{grid-template-columns:1fr}
   .sheet-grid{grid-template-columns:repeat(2,1fr)}
@@ -355,7 +355,7 @@ body.rtl .ar-hand,body.rtl .h1-ar{display:none}
     </div>
   </div>
 
-  <svg class="postmark hit" viewBox="0 0 220 130" aria-hidden="true"><use href="#postmark"/><text id="pm-date" x="152" y="70" text-anchor="middle" fill="currentColor" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="15" letter-spacing=".5"></text></svg>
+  <svg class="postmark hit" viewBox="0 0 220 130" aria-hidden="true"><use href="#postmark"/><text id="pm-date" x="152" y="70" text-anchor="middle" fill="currentColor" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="11.5" letter-spacing=".3"></text></svg>
   <div class="env-body">
     <div class="address">
       
@@ -383,8 +383,8 @@ body.rtl .ar-hand,body.rtl .h1-ar{display:none}
         <div class="field"><span data-t="fDay">Day</span><div class="chips" id="days" role="group" aria-label="Day"></div></div>
         <div class="field"><span data-t="fTime">Time</span><div class="chips" id="times" role="group" aria-label="Time">
           <button class="chip" aria-pressed="true" data-v="Earliest">Earliest</button>
-          <button class="chip" aria-pressed="false" data-v="Morning">Morning<small>9–1</small></button>
-          <button class="chip" aria-pressed="false" data-v="Evening">Evening<small>5–9</small></button>
+          <button class="chip" aria-pressed="false" data-v="Morning">Morning</button>
+          <button class="chip" aria-pressed="false" data-v="Evening">Evening</button>
         </div></div>
         <div class="field row2">
           <label><span class="sr" style="display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:2px">Name</span><input class="inp" id="nm" autocomplete="name" placeholder="Your name"></label>
@@ -461,17 +461,17 @@ body.rtl .ar-hand,body.rtl .h1-ar{display:none}
       <figure class="pc">
         <blockquote class="msg">“Dr. Alia Almansoori saved my life!”</blockquote>
         <span class="rule" aria-hidden="true"></span>
-        <figcaption class="addr"><span class="mini-stamp" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>From: Aina T.</span><span>Google review</span></span></figcaption>
+        <figcaption class="addr"><span class="mini-stamp" aria-hidden="true"></span><span class="lines"><span>From: Aina T.</span><span>Google review</span></span></figcaption>
       </figure>
       <figure class="pc">
         <blockquote class="msg">“Your professionalism and kindness truly make a difference.”</blockquote>
         <span class="rule" aria-hidden="true"></span>
-        <figcaption class="addr"><span class="mini-stamp g" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>To: Dr. Alia</span><span>Google review</span></span></figcaption>
+        <figcaption class="addr"><span class="mini-stamp g" aria-hidden="true"></span><span class="lines"><span>About: Dr. Alia</span><span>Google review</span></span></figcaption>
       </figure>
       <figure class="pc">
-        <blockquote class="msg">“Hygienic, with very friendly staff that greet you when you enter.”</blockquote>
+        <blockquote class="msg">“…hygienic and has very friendly staff that greet you when you enter.”</blockquote>
         <span class="rule" aria-hidden="true"></span>
-        <figcaption class="addr"><span class="mini-stamp r" aria-hidden="true"></span><span class="lines"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>From: a Local Guide</span><span>Google review</span></span></figcaption>
+        <figcaption class="addr"><span class="mini-stamp r" aria-hidden="true"></span><span class="lines"><span>From: a Local Guide</span><span>Google review</span></span></figcaption>
       </figure>
     </div>
   </div>
